@@ -2,10 +2,8 @@
 
 [resource]
 params_cull_mode = 2
-albedo_color = Color( 0.19959847, 0.19959847, 0.19959847, 0.083809778 )
+albedo_color = Color( 0.02196, 0.02196, 0.02196, 0.083809778 )
 flags_transparent = true
 metallic = 0.14
+metallic_specular = 0.15
 roughness = 0.13867
-clearcoat_enabled = true
-clearcoat = 0.55
-clearcoat_gloss = 0.85

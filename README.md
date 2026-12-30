@@ -1,6 +1,6 @@
 # Sakura Ice · 樱雪
 
-**Model 3　/　1.1　/　Christoph**
+**Model 3　/　1.2　/　Christoph**
 
 ![樱雪左前视角](models/sakura/preview/spin_00.jpg)
 
@@ -12,13 +12,17 @@
 | **制动灯** | **充电盖** |
 | ![制动灯](models/sakura/preview/shot_brake.jpg) | ![充电盖](models/sakura/preview/shot_charge_port.jpg) |
 
+## 1.2 材质调整
+
+车身、车门、前后舱盖和充电盖的涂装底色系数统一为 0.09。降低玻璃和轮胎的镜面反射，移除额外清漆层，保留冰蓝线条、樱花图案和独立灯光。
+
 ## 资源与版本
 
 - 清单位于 `apviz.json`，模型标识为 `sakura`。
 - 场景入口为 `models/sakura/resources/Ego/3/Model_3.tscn`。
 - 网格、轮毂、制动组件与材质位于 `models/sakura/resources/Ego/Sakura/`。
 - S3TC 纹理位于 `models/sakura/resources/.import/`。
-- 预览包含 72 个环绕角度和 9 张状态图，按 Godot 场景导出的部件变换离线渲染。
+- 预览包含 72 个环绕角度和 9 张状态图，使用 Godot 导出的部件变换和原厂环境贴图，按 GLES2 光照近似离线渲染。
 - 对应原厂资源包 SHA-256 为 `396334a82f0b08d415c5f3b04ecd714c40a89b6377d26198f65b8e3441e5a75a`。
 
 ## 署名

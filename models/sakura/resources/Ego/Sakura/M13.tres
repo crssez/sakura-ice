@@ -2,12 +2,10 @@
 
 [resource]
 params_cull_mode = 2
-albedo_color = Color( 1, 0.49261677, 0, 1 )
+albedo_color = Color( 0.11, 0.05419, 0, 1 )
 metallic = 0.14
+metallic_specular = 0.15
 roughness = 0.31543
-clearcoat_enabled = true
-clearcoat = 0.55
-clearcoat_gloss = 0.85
 emission_enabled = true
 emission = Color( 0.10666699, 0.043509547, 0.0057145539, 1 )
-emission_energy = 0.55
+emission_energy = 0.08
