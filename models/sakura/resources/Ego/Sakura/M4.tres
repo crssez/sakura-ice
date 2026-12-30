@@ -1,0 +1,10 @@
+[gd_resource type="SpatialMaterial" load_steps=2 format=2]
+
+[ext_resource path="res://Ego/Sakura/Sakura_0.png" type="Texture" id=1]
+
+[resource]
+params_cull_mode = 2
+albedo_color = Color( 0.76402657, 0.76402657, 0.76402657, 1 )
+albedo_texture = ExtResource( 1 )
+metallic = 0.14
+roughness = 0.30324

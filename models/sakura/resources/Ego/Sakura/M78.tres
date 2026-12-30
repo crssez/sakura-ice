@@ -1,0 +1,7 @@
+[gd_resource type="SpatialMaterial" load_steps=2 format=2]
+
+[resource]
+params_cull_mode = 2
+albedo_color = Color( 0.21787768, 0.24424398, 0.27836473, 1 )
+metallic = 0.25
+roughness = 0.5

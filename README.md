@@ -1,18 +1,26 @@
-# Sakura Ice Roadster · 樱雪
-Version 1.0 · Christoph
+# Sakura Ice · 樱雪
 
-An independent animated 3D artwork featuring pearl-silver bodywork, ice-blue crystal lines, silver-haired anime artwork, and drifting cherry petals.
+**Model 3　/　1.1　/　Christoph**
 
-## Files
-- `Sakura-Ice-Refined.glb`: finalized glTF 2.0 model with embedded materials and seven animation clips.
-- `project.godot`: standalone Godot 3 project, opening `Showroom.tscn`.
-- `preview.html`: interactive browser gallery (local HTTP; Model Viewer library loaded from its CDN).
-- `preview/`: twelve 960 × 600 JPEG images of the artwork and its animated components.
-- `manifest.json`: SHA-256 and file sizes.
-- `verify.py`: local package integrity verification.
+![樱雪左前视角](models/sakura/preview/spin_00.jpg)
 
-## Open
-Import `project.godot` in Godot 3.x and run the Showroom scene. Drag the mouse to orbit; the buttons play the animation clips. The browser preview provides additional lighting and camera controls. Serve this folder using `python3 -m http.server 8766` and open `http://127.0.0.1:8766/preview.html`.
+珠光银车身搭配冰蓝线条与樱花涂装。左右蝴蝶门、前舱盖、后舱盖和充电盖按模型铰链开合。四个轮位沿用车辆场景的转向与滚动节点。
 
-## Credits
-Original vehicle model: vecarz / heynic, [Tesla Roadster 2020 | www.vecarz.com](https://sketchfab.com/3d-models/tesla-roadster-2020-wwwvecarzcom-fac3d813620f4c4a95da1933c2592069), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Modified geometry, texture UVs, livery artwork, materials, optical meshes, movable panels and demonstration animations.
+| 双门开启 | 前后舱开启 |
+| --- | --- |
+| ![蝴蝶门](models/sakura/preview/shot_doors.jpg) | ![前后舱](models/sakura/preview/shot_flaps.jpg) |
+| **制动灯** | **充电盖** |
+| ![制动灯](models/sakura/preview/shot_brake.jpg) | ![充电盖](models/sakura/preview/shot_charge_port.jpg) |
+
+## 资源与版本
+
+- 清单位于 `apviz.json`，模型标识为 `sakura`。
+- 场景入口为 `models/sakura/resources/Ego/3/Model_3.tscn`。
+- 网格、轮毂、制动组件与材质位于 `models/sakura/resources/Ego/Sakura/`。
+- S3TC 纹理位于 `models/sakura/resources/.import/`。
+- 预览包含 72 个环绕角度和 9 张状态图，按 Godot 场景导出的部件变换离线渲染。
+- 对应原厂资源包 SHA-256 为 `396334a82f0b08d415c5f3b04ecd714c40a89b6377d26198f65b8e3441e5a75a`。
+
+## 署名
+
+原始几何模型由 [vecarz / heynic](https://sketchfab.com/3d-models/tesla-roadster-2020-wwwvecarzcom-fac3d813620f4c4a95da1933c2592069) 制作，依据 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权。改编内容包括网格优化、UV 与涂装、材质、活动面板、灯具和动画适配。

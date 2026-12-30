@@ -1,0 +1,975 @@
+{
+ "format": 1,
+ "models": [
+  {
+   "id": "sakura",
+   "name": "Sakura Ice · 樱雪",
+   "version": "1.1",
+   "author": "Christoph",
+   "description": "珠光银双门跑车，配冰蓝线条和樱花涂装。左右蝴蝶门、前后舱盖、充电盖、车灯与车轮接入 Model 3 场景。",
+   "changes": "按原厂节点重建 Godot 3.2.2 场景，适配双门铰链、轮毂切换及分区灯光。",
+   "requires": {
+    "cars": [
+     "MODEL_3"
+    ],
+    "base_sha256": [
+     "396334a82f0b08d415c5f3b04ecd714c40a89b6377d26198f65b8e3441e5a75a"
+    ]
+   },
+   "root": "models/sakura/resources",
+   "pictures": "models/sakura/preview",
+   "shot_titles": {
+    "shot_charge_port": "充电盖",
+    "shot_hood": "前舱盖",
+    "shot_trunk": "后舱盖"
+   },
+   "files": [
+    {
+     "path": ".import/Sakura_0.png-cad747a95ade73a72e65acc66a75fa9b.s3tc.stex",
+     "size": 174796,
+     "sha256": "78475d43bbccf1eff7c9194804bec3f20be8d255fcc9e42789944dfce82c5472"
+    },
+    {
+     "path": ".import/Sakura_3.png-3facb7f01b91532daf79240829623ad8.s3tc.stex",
+     "size": 2764,
+     "sha256": "e6f768eb0d774b170ac754f64b10ae665471be6d6d214a749078bd7db562bb92"
+    },
+    {
+     "path": ".import/Sakura_5.png-5d4979a7d44aa6a89f04ce786295923d.s3tc.stex",
+     "size": 699084,
+     "sha256": "2d060cc0d72fb4e3b80acfaec621512008cc99c76a65988c02b888b378c6e0dc"
+    },
+    {
+     "path": ".import/Sakura_7.png-a16310a8d8f085251466eab772056034.s3tc.stex",
+     "size": 11184844,
+     "sha256": "0ad2ba91c53aaf5c4b6fea493ecec419462ba9df8f8efd452f680e11ebcbec0e"
+    },
+    {
+     "path": ".import/Sakura_8.png-3b2171feaa3756a58a60424dc1090d78.s3tc.stex",
+     "size": 1398140,
+     "sha256": "98aab5120380a74e3f4d84636b0194faa78f01f7c10ead0834e012321b08c489"
+    },
+    {
+     "path": "Ego/3/Model_3.tscn",
+     "size": 51438,
+     "sha256": "993b91fae6b776dbee4e91a98cb5dcf511d97a0c622dcc8318953653829e590e"
+    },
+    {
+     "path": "Ego/Sakura/BodyMesh.mesh",
+     "size": 1750209,
+     "sha256": "7a78dec3ca15dcc3e506f2533024139e49230f03a747295ac86ccce0a01eb060"
+    },
+    {
+     "path": "Ego/Sakura/BrakeF.mesh",
+     "size": 7000,
+     "sha256": "bf0df95e1d1430dce9c95b073ea77c7a9aa0ec981f7b59768beedb832e9cb1b3"
+    },
+    {
+     "path": "Ego/Sakura/BrakeF.tscn",
+     "size": 222,
+     "sha256": "c178fcae49ff0255ec533732c38f94a7e16e20825a065ff774a9202750ba5adc"
+    },
+    {
+     "path": "Ego/Sakura/BrakeR.mesh",
+     "size": 7000,
+     "sha256": "f908f2e2df8685b7415acd2310e2c6da172d4e05df62a5094ef308cef95e8499"
+    },
+    {
+     "path": "Ego/Sakura/BrakeR.tscn",
+     "size": 222,
+     "sha256": "3bd99f576738792d477ef26400c174e6ec48260c8d63007c3313e870d45077a7"
+    },
+    {
+     "path": "Ego/Sakura/Brake_Lights_Center.mesh",
+     "size": 6280,
+     "sha256": "83a5dd8b6ad30c8762628addc43d1147e08600d13c6018c64bf4f22763c6d717"
+    },
+    {
+     "path": "Ego/Sakura/Brake_Lights_GLOBAL.mesh",
+     "size": 31192,
+     "sha256": "ef1bd46fe2ac1315ce268c98541b66c10bb9fc60447bbfdc0c7f3c2aed0e55df"
+    },
+    {
+     "path": "Ego/Sakura/Brake_Lights_Left.mesh",
+     "size": 13144,
+     "sha256": "f02618e6a7b7022771aae8828a24e01f2de48aa5e568b9ce6f34d30fc334aa83"
+    },
+    {
+     "path": "Ego/Sakura/Brake_Lights_Right.mesh",
+     "size": 13056,
+     "sha256": "305e48331f41279909a13b983c8fefd6e3ad62ea11dd45475c3941dbb7dc5a7c"
+    },
+    {
+     "path": "Ego/Sakura/Charge_Cap.mesh",
+     "size": 5549,
+     "sha256": "4ac2c0d6ddf3620613142a86cf98fef5fed90494ea2be68457e114f3d3a2d59c"
+    },
+    {
+     "path": "Ego/Sakura/Chargeport.mesh",
+     "size": 5124,
+     "sha256": "4552d9874a6203bae1681aff56764562d8515eb4cdbe58b3ab860b3e91ae9fcf"
+    },
+    {
+     "path": "Ego/Sakura/DRL.mesh",
+     "size": 2140,
+     "sha256": "95bf3b3795388852d57fc67ee86ae49797cade25452a7da34b886f35f7d060a5"
+    },
+    {
+     "path": "Ego/Sakura/Defrost_Front.mesh",
+     "size": 18156,
+     "sha256": "be93fa69acbafe05ccc947075f7fac8f9c2c0a73e3b1a9fa6dfedd5ac85d5ad2"
+    },
+    {
+     "path": "Ego/Sakura/Defrost_Rear.mesh",
+     "size": 32148,
+     "sha256": "2f9b6768f4569e8dc0833cfea8ff4e84ded8d98ce4be824f582f90952782622e"
+    },
+    {
+     "path": "Ego/Sakura/Door_LF.mesh",
+     "size": 108283,
+     "sha256": "b8392a2bcdad67259b0da22f2370d8b918015095a3b55e6e392b1f1ff6d42663"
+    },
+    {
+     "path": "Ego/Sakura/Door_RF.mesh",
+     "size": 108199,
+     "sha256": "6244c7e7710f49936f683ce6c0f4ee66aa746c65ad23d5576ed183c554fcf010"
+    },
+    {
+     "path": "Ego/Sakura/Empty.mesh",
+     "size": 748,
+     "sha256": "50fd025e3e8fa17233aac13389a8debbd7a67aba14cb9ead9ad1319c054829c6"
+    },
+    {
+     "path": "Ego/Sakura/Fog_Lights_Front.mesh",
+     "size": 3052,
+     "sha256": "493d7e49fc8232f22ad682947805a054d1d58a1cd82b158c0ec8c9a93f677547"
+    },
+    {
+     "path": "Ego/Sakura/Fog_Lights_Rear_Left_GLOBAL.mesh",
+     "size": 46352,
+     "sha256": "26d65d1752b3667da4cf6bd3b9bac72b374c3adf2a6e21adad6b0e5814f9f516"
+    },
+    {
+     "path": "Ego/Sakura/Fog_Lights_Rear_Right_GLOBAL.mesh",
+     "size": 43872,
+     "sha256": "c034dd32395ebcf4e8fbe13e1d3d65d8b0eed29d353dedd81e6355cb6e312945"
+    },
+    {
+     "path": "Ego/Sakura/Headlights.mesh",
+     "size": 21164,
+     "sha256": "fb807549033903a92267160ed94794de887767bf3c6adff0e95423295afbbd08"
+    },
+    {
+     "path": "Ego/Sakura/Headlights_Rear.mesh",
+     "size": 25556,
+     "sha256": "00ecf1f6525cc836cb8e6684c7cee1d04a332e937e522b61530c3272739f4028"
+    },
+    {
+     "path": "Ego/Sakura/Hood.mesh",
+     "size": 26640,
+     "sha256": "05b8eec708bd022821aec2b071829c9106bee9600f93c32afd6e48d02ace7e6e"
+    },
+    {
+     "path": "Ego/Sakura/Left_Turn_Signal.mesh",
+     "size": 17508,
+     "sha256": "382736d2b2aad90fb665cec3988a916027febd587875bdb0d5cdd2f7b4115e84"
+    },
+    {
+     "path": "Ego/Sakura/Left_Turn_Signal_Rear_GLOBAL.mesh",
+     "size": 11152,
+     "sha256": "715a50cc0120e108f90424c1ac6cd8d237808966654a638f8246fa498f721140"
+    },
+    {
+     "path": "Ego/Sakura/M0.tres",
+     "size": 252,
+     "sha256": "557d231fabee718e681fbdd6faf873bf5f4d44ea3a82df12e4b5f7f946c51580"
+    },
+    {
+     "path": "Ego/Sakura/M1.tres",
+     "size": 163,
+     "sha256": "ab128311bbed2a96b726c685b490cf5d154e4b00c7f98fed26f935bc1aa8ec3c"
+    },
+    {
+     "path": "Ego/Sakura/M10.tres",
+     "size": 193,
+     "sha256": "493af42697f76c52399b40f31fd6180c95d76151a3328e155d7684118d15c896"
+    },
+    {
+     "path": "Ego/Sakura/M11.tres",
+     "size": 187,
+     "sha256": "1b9584e09445b207a632b663e0a3be10fb0b21f1bfd7e67afcf7604844f21acc"
+    },
+    {
+     "path": "Ego/Sakura/M12.tres",
+     "size": 332,
+     "sha256": "0867facb268865ed82ae317efdbebf184977843fd3c53273a9cb1d6eb2d0a6c3"
+    },
+    {
+     "path": "Ego/Sakura/M13.tres",
+     "size": 345,
+     "sha256": "fec155d38cc1c221eac3af5e011e187c9e49038ccca70a8dbb3d981315222428"
+    },
+    {
+     "path": "Ego/Sakura/M16.tres",
+     "size": 163,
+     "sha256": "91c182994575358f645b0cc0385fba27be5981ea70894b9a8ede57bca10845eb"
+    },
+    {
+     "path": "Ego/Sakura/M17.tres",
+     "size": 290,
+     "sha256": "bdb881c7698d471bcd16f66ec02e88331da5e54cf4f0efb5c0d4d27170cbcb28"
+    },
+    {
+     "path": "Ego/Sakura/M2.tres",
+     "size": 194,
+     "sha256": "7ba610e2e7548c3cf78253559f8845446eeb150ef3d2ccebfa0c9b998a657d65"
+    },
+    {
+     "path": "Ego/Sakura/M20.tres",
+     "size": 288,
+     "sha256": "322d263a0694257b6270c7bc14e13fae23bd002a9ea1878e72249e3cfc04536e"
+    },
+    {
+     "path": "Ego/Sakura/M23.tres",
+     "size": 160,
+     "sha256": "2f306c6f2628088cba4e82923eec43c56bc2ff0021182aeb63f152be16bd102e"
+    },
+    {
+     "path": "Ego/Sakura/M25.tres",
+     "size": 187,
+     "sha256": "ab96c338f280a06efbcd15c0ae50d8c1883fd9f770673b5c37a4455a4da638b6"
+    },
+    {
+     "path": "Ego/Sakura/M3.tres",
+     "size": 190,
+     "sha256": "82d1e62925ffcb309a1544311e91caf0d2405bd653d1522e75a5a65db660c1ab"
+    },
+    {
+     "path": "Ego/Sakura/M30.tres",
+     "size": 186,
+     "sha256": "e878919d5171ebf37d391f1e1412b2bb2a02ad2f54451dea320fd0563558def9"
+    },
+    {
+     "path": "Ego/Sakura/M31.tres",
+     "size": 286,
+     "sha256": "9150139c6601af1aa276f338acc38fd880ee3dff7215ea261ac23de315768ce9"
+    },
+    {
+     "path": "Ego/Sakura/M32.tres",
+     "size": 280,
+     "sha256": "5924bcb51281ce767024df4d0d51f55d6b560f6d9c3f6599411631044a40faab"
+    },
+    {
+     "path": "Ego/Sakura/M33.tres",
+     "size": 332,
+     "sha256": "a72f4156c1029f0b9ed990fb48fc9773d30768bd51b0e4168617c7f3776d164b"
+    },
+    {
+     "path": "Ego/Sakura/M4.tres",
+     "size": 297,
+     "sha256": "410f39becc4d17898a83ed50eb339aeb8ce655083590449b9a232ffbd7983448"
+    },
+    {
+     "path": "Ego/Sakura/M40.tres",
+     "size": 186,
+     "sha256": "67bacc205aba67c5eb2169f90e48feb00f4e1fc77dee3db78ac718f063849e9b"
+    },
+    {
+     "path": "Ego/Sakura/M41.tres",
+     "size": 186,
+     "sha256": "67bacc205aba67c5eb2169f90e48feb00f4e1fc77dee3db78ac718f063849e9b"
+    },
+    {
+     "path": "Ego/Sakura/M42.tres",
+     "size": 186,
+     "sha256": "67bacc205aba67c5eb2169f90e48feb00f4e1fc77dee3db78ac718f063849e9b"
+    },
+    {
+     "path": "Ego/Sakura/M43.tres",
+     "size": 186,
+     "sha256": "67bacc205aba67c5eb2169f90e48feb00f4e1fc77dee3db78ac718f063849e9b"
+    },
+    {
+     "path": "Ego/Sakura/M46.tres",
+     "size": 190,
+     "sha256": "d346d49e21017783827cce304bced165685447f8c4035f678b38b30f476c82ba"
+    },
+    {
+     "path": "Ego/Sakura/M47.tres",
+     "size": 170,
+     "sha256": "437e68846d010713c2df78e4fc162a56f4e8b71efdf2456f61555290ba492b4f"
+    },
+    {
+     "path": "Ego/Sakura/M48.tres",
+     "size": 170,
+     "sha256": "437e68846d010713c2df78e4fc162a56f4e8b71efdf2456f61555290ba492b4f"
+    },
+    {
+     "path": "Ego/Sakura/M5.tres",
+     "size": 255,
+     "sha256": "6427a4164845870982e892ae115985c884b2f2f9913a7195635b059ab71218e6"
+    },
+    {
+     "path": "Ego/Sakura/M58.tres",
+     "size": 188,
+     "sha256": "609f9774f71558d8b9fcd5643f7ec61aed8772a4bb31df5f23acf321e783896d"
+    },
+    {
+     "path": "Ego/Sakura/M59.tres",
+     "size": 188,
+     "sha256": "609f9774f71558d8b9fcd5643f7ec61aed8772a4bb31df5f23acf321e783896d"
+    },
+    {
+     "path": "Ego/Sakura/M6.tres",
+     "size": 332,
+     "sha256": "de620c32694f6396f57cb6cb63ba352abb4fd2993618628a3f8a3e86762f7766"
+    },
+    {
+     "path": "Ego/Sakura/M60.tres",
+     "size": 188,
+     "sha256": "609f9774f71558d8b9fcd5643f7ec61aed8772a4bb31df5f23acf321e783896d"
+    },
+    {
+     "path": "Ego/Sakura/M61.tres",
+     "size": 188,
+     "sha256": "609f9774f71558d8b9fcd5643f7ec61aed8772a4bb31df5f23acf321e783896d"
+    },
+    {
+     "path": "Ego/Sakura/M62.tres",
+     "size": 187,
+     "sha256": "0201c6f72332248aad7461ee254a557bbffce1fcb3ff0dd9a6dd24c677be32b8"
+    },
+    {
+     "path": "Ego/Sakura/M63.tres",
+     "size": 187,
+     "sha256": "0201c6f72332248aad7461ee254a557bbffce1fcb3ff0dd9a6dd24c677be32b8"
+    },
+    {
+     "path": "Ego/Sakura/M64.tres",
+     "size": 187,
+     "sha256": "0201c6f72332248aad7461ee254a557bbffce1fcb3ff0dd9a6dd24c677be32b8"
+    },
+    {
+     "path": "Ego/Sakura/M65.tres",
+     "size": 187,
+     "sha256": "0201c6f72332248aad7461ee254a557bbffce1fcb3ff0dd9a6dd24c677be32b8"
+    },
+    {
+     "path": "Ego/Sakura/M68.tres",
+     "size": 187,
+     "sha256": "d7912d5801f2d3f3095e3fd607b3141b5a9a658a2daf126ee9f7b45d4da006ea"
+    },
+    {
+     "path": "Ego/Sakura/M69.tres",
+     "size": 183,
+     "sha256": "a4f35ca832dfac0adbe2a6e15527fd9d1c154c24ba6232db6df0943201129a8d"
+    },
+    {
+     "path": "Ego/Sakura/M7.tres",
+     "size": 264,
+     "sha256": "a3ca25f50021f0c9df2f423ef7237c27d57c13a77175739d98aacb29b019b57d"
+    },
+    {
+     "path": "Ego/Sakura/M70.tres",
+     "size": 186,
+     "sha256": "9608fd40578e65046ccc8d6ca19246fad7b27bbbd773cbd5b9a42c19bda66218"
+    },
+    {
+     "path": "Ego/Sakura/M71.tres",
+     "size": 273,
+     "sha256": "66ef94af45a3618b25bf3ea65d9e3b581663348df406faab33663c8164da409f"
+    },
+    {
+     "path": "Ego/Sakura/M72.tres",
+     "size": 332,
+     "sha256": "de620c32694f6396f57cb6cb63ba352abb4fd2993618628a3f8a3e86762f7766"
+    },
+    {
+     "path": "Ego/Sakura/M73.tres",
+     "size": 332,
+     "sha256": "de620c32694f6396f57cb6cb63ba352abb4fd2993618628a3f8a3e86762f7766"
+    },
+    {
+     "path": "Ego/Sakura/M74.tres",
+     "size": 332,
+     "sha256": "de620c32694f6396f57cb6cb63ba352abb4fd2993618628a3f8a3e86762f7766"
+    },
+    {
+     "path": "Ego/Sakura/M75.tres",
+     "size": 332,
+     "sha256": "de620c32694f6396f57cb6cb63ba352abb4fd2993618628a3f8a3e86762f7766"
+    },
+    {
+     "path": "Ego/Sakura/M76.tres",
+     "size": 332,
+     "sha256": "de620c32694f6396f57cb6cb63ba352abb4fd2993618628a3f8a3e86762f7766"
+    },
+    {
+     "path": "Ego/Sakura/M77.tres",
+     "size": 184,
+     "sha256": "3fbcedc11273b6cfba0f820ca2a12ce2849427ce7a63396ea2c2d3eb3161f293"
+    },
+    {
+     "path": "Ego/Sakura/M78.tres",
+     "size": 186,
+     "sha256": "070b68cd502ac1c442687581f8ad5307f79b71f85d1ad8f6bcebfaa1d822780b"
+    },
+    {
+     "path": "Ego/Sakura/M79.tres",
+     "size": 186,
+     "sha256": "2c144cd7923f5617f068d8c9a304e773cde20cb636c53fd859f80fb3ff99dfa9"
+    },
+    {
+     "path": "Ego/Sakura/M8.tres",
+     "size": 287,
+     "sha256": "3258e72edaae27944598a0c18359465856c5843e7dc4778bc0e919aa8c735f41"
+    },
+    {
+     "path": "Ego/Sakura/M80.tres",
+     "size": 272,
+     "sha256": "b9b58bf55f9aefa6c8942574f090dbb563b0202bb4bd485f8f244bc137ce036b"
+    },
+    {
+     "path": "Ego/Sakura/M81.tres",
+     "size": 227,
+     "sha256": "06db9aba464075480b7f15c1b09331185731dc0a9dc1315fd9af13336eecf87a"
+    },
+    {
+     "path": "Ego/Sakura/M82.tres",
+     "size": 225,
+     "sha256": "980b018fa2975bcf956642bd63fe3055e992c7d37bc2f135a1449322eb19caab"
+    },
+    {
+     "path": "Ego/Sakura/M83.tres",
+     "size": 229,
+     "sha256": "f831c9e5b875973ac00651cbbedd250c5f180edf9781ef6d9057ba97c735ae98"
+    },
+    {
+     "path": "Ego/Sakura/M84.tres",
+     "size": 231,
+     "sha256": "a96c4def11e588c2bf82355432c6d07d83801250c968e85a0fa71ac7b7998f35"
+    },
+    {
+     "path": "Ego/Sakura/M85.tres",
+     "size": 221,
+     "sha256": "a20d9235040e4ae8c48ace39ccbbb5e78b82be068630acfb41032a54b83ce4a9"
+    },
+    {
+     "path": "Ego/Sakura/M9.tres",
+     "size": 190,
+     "sha256": "33e774c35f6b997c2c2a37ad888dc15128b5a85a717001a44ab38d80ffe43f5c"
+    },
+    {
+     "path": "Ego/Sakura/Reverse_Lights_Left.mesh",
+     "size": 50164,
+     "sha256": "6212ac6d75fbd66b86bd50d002a90c04db5d7a9b8ec7c2f766f4b567fd02f3ad"
+    },
+    {
+     "path": "Ego/Sakura/Reverse_Lights_Right.mesh",
+     "size": 47944,
+     "sha256": "f465dfe077649bfc279f0a1796164f3955d525d9c1620be8485aa7b17306217a"
+    },
+    {
+     "path": "Ego/Sakura/Right_Turn_Signal.mesh",
+     "size": 17476,
+     "sha256": "87b4476fed0de1fc4562d07a4af7d354cb1d8029c62dbfeccbec09e5c70c0a95"
+    },
+    {
+     "path": "Ego/Sakura/Right_Turn_Signal_Rear_GLOBAL.mesh",
+     "size": 8820,
+     "sha256": "b50d26d3b3b6f3e4987a03502a90a9ca09b2ae102d76088af494daa36b4703ab"
+    },
+    {
+     "path": "Ego/Sakura/Sakura_0.png.import",
+     "size": 348,
+     "sha256": "355b0aa2566b2fd44b927eac270ef05cb267535bf5214bbf4392794497edf5ed"
+    },
+    {
+     "path": "Ego/Sakura/Sakura_3.png.import",
+     "size": 348,
+     "sha256": "ee2c864b4d486d8171dfb8d663df267437f46efec75ee1116700025d25d676d2"
+    },
+    {
+     "path": "Ego/Sakura/Sakura_5.png.import",
+     "size": 348,
+     "sha256": "9dffa2274e30819f2e4b96a2a7a631746f33432e6dd3e2ff65071f03f19789fd"
+    },
+    {
+     "path": "Ego/Sakura/Sakura_7.png.import",
+     "size": 348,
+     "sha256": "cea2eb844a1772bda91b7eae5a6cb789aa9b412ab0c92e950a6aa1f0758d0329"
+    },
+    {
+     "path": "Ego/Sakura/Sakura_8.png.import",
+     "size": 348,
+     "sha256": "b1f102628b02177b6b3eaf698e33ae548f45d20088ade66a3de255eea7d74115"
+    },
+    {
+     "path": "Ego/Sakura/Trunk.mesh",
+     "size": 57967,
+     "sha256": "541d80449d0c027893d1ed8e555540c8e4762c3f709923c29bca92353389e230"
+    },
+    {
+     "path": "Ego/Sakura/Wheel.mesh",
+     "size": 154556,
+     "sha256": "d6b18af6024dd05f9a5dd879cc512d2b97d9017f9434fe4d538e68d6c9dcc446"
+    },
+    {
+     "path": "Ego/Sakura/WheelHub.tscn",
+     "size": 223,
+     "sha256": "7cf997a7294064ccba960e7b0b9ef37ed94e2880b92269b7385277978acd5302"
+    },
+    {
+     "path": "Ego/Sakura/Window_LF.mesh",
+     "size": 9551,
+     "sha256": "ea19331f8602cd2d3f14851f14c148b3199da8d435a0a57e5e2bd4a68ca10d52"
+    },
+    {
+     "path": "Ego/Sakura/Window_RF.mesh",
+     "size": 9551,
+     "sha256": "84e3d0b6fd38f77f890eb918d71651e1e50d28308cc1b5c44ce535e24bef8066"
+    }
+   ],
+   "needs": [
+    "Ego/3/Chargeport.material",
+    "Ego/3/Ground_Plane.material",
+    "Ego/3/Headlights_Projection.material",
+    "Ego/3/Objects/Floor.obj",
+    "Ego/3/Objects/Headlights_Projections.obj",
+    "Ego/3/Objects/Stoplights_Projections.obj",
+    "Ego/3/Stoplights_Projection.material",
+    "misc_geom/Plate_Viewport.tscn",
+    "mobile/materials/airflow.material",
+    "mobile/materials/defrost_front.material",
+    "mobile/materials/defrost_rear_3.material",
+    "mobile/scripts/Airflow.gd",
+    "mobile/scripts/DefrostFront.gd",
+    "mobile/scripts/DefrostRear.gd",
+    "mobile/scripts/Marker.gd",
+    "mobile/scripts/Vehicles/Model_3.gd",
+    "scripts/ChargePortLED.gd"
+   ],
+   "preview": {
+    "spin": [
+     {
+      "path": "models/sakura/preview/spin_00.jpg",
+      "size": 93298,
+      "sha256": "9caf393fea2b67671b141a363937a284bd24a5aba3dcc7c76f9adb10c0b2d462"
+     },
+     {
+      "path": "models/sakura/preview/spin_01.jpg",
+      "size": 90223,
+      "sha256": "d8320122378879c0ee4dcfd7fe2838f590671cc19b16740e4ec5701ce1239ac5"
+     },
+     {
+      "path": "models/sakura/preview/spin_02.jpg",
+      "size": 87100,
+      "sha256": "86e7af48c8c8a143e2ecb8b7126134215c3fff195dc63ee41be9ad1c84f3fa0a"
+     },
+     {
+      "path": "models/sakura/preview/spin_03.jpg",
+      "size": 83713,
+      "sha256": "6936ff84089b69599ad80c0ba2e65d792c432ab249c36769d5a06c2a06db35f9"
+     },
+     {
+      "path": "models/sakura/preview/spin_04.jpg",
+      "size": 79937,
+      "sha256": "60859411e557b241e1e18d7c66c7ded945bc13becfb87acfdb730cfa37034560"
+     },
+     {
+      "path": "models/sakura/preview/spin_05.jpg",
+      "size": 75839,
+      "sha256": "d325c972e1dfdec761ce9a7fc256061a0744652dd7524bb84d027e17190f05f6"
+     },
+     {
+      "path": "models/sakura/preview/spin_06.jpg",
+      "size": 70972,
+      "sha256": "775754b8a9f55b11f6b6132a852d54aaaff7dd7f9f4ae28a05a4f80c5eefe7ee"
+     },
+     {
+      "path": "models/sakura/preview/spin_07.jpg",
+      "size": 66701,
+      "sha256": "617cc3ec0b6723fb87705ddc2e6b939f2f504721f48926ba7e4ae9a009fb38a7"
+     },
+     {
+      "path": "models/sakura/preview/spin_08.jpg",
+      "size": 63635,
+      "sha256": "8ec3596af89a3a6ac1f8226a5fbcbed41f53590fe0db06dcb2c2fb09690b6876"
+     },
+     {
+      "path": "models/sakura/preview/spin_09.jpg",
+      "size": 62403,
+      "sha256": "ef1175e39a001002c6d99b367c1b62f5b1129dbfcc5f9b895586a8f9d82dae43"
+     },
+     {
+      "path": "models/sakura/preview/spin_10.jpg",
+      "size": 63173,
+      "sha256": "08090e0378ee7002a24e4304014c62db8d0b1ba99fb686204ed6184d3a6cbc15"
+     },
+     {
+      "path": "models/sakura/preview/spin_11.jpg",
+      "size": 65919,
+      "sha256": "fae8848ee4719e5131a8cfffc7b40f8ec9823c35bc9ed6d99f8fe362a4c64a7b"
+     },
+     {
+      "path": "models/sakura/preview/spin_12.jpg",
+      "size": 69869,
+      "sha256": "68dd40238170ed123cf26b3fba3119995b84e19b1371c04813fc9a1f4895202e"
+     },
+     {
+      "path": "models/sakura/preview/spin_13.jpg",
+      "size": 74285,
+      "sha256": "1d45e9b4ef6113caad25e42f44823de4a424e47263b8f14739b1b8577202635c"
+     },
+     {
+      "path": "models/sakura/preview/spin_14.jpg",
+      "size": 78215,
+      "sha256": "f759da6e5431891ea082023c06de0fa094ed04b6bf023d8e6203d8212f180859"
+     },
+     {
+      "path": "models/sakura/preview/spin_15.jpg",
+      "size": 81637,
+      "sha256": "202802a498328f01487e516b9af436c2d2aa2e721d91db57f42de184a3b7ebef"
+     },
+     {
+      "path": "models/sakura/preview/spin_16.jpg",
+      "size": 84640,
+      "sha256": "d5dbe90cf3bb9d256ad3bb9662ab142377fe7dbb1d37b8be69feae99fb860b7d"
+     },
+     {
+      "path": "models/sakura/preview/spin_17.jpg",
+      "size": 87483,
+      "sha256": "42fa79db68f2aca2209dba27f93e19c69b68f66532aca5f67902540a685e78da"
+     },
+     {
+      "path": "models/sakura/preview/spin_18.jpg",
+      "size": 90343,
+      "sha256": "42e9e5df4636398ae5e2d0ac2ff8fbc78a63d9cf34ea3fceafaf612b988e3d03"
+     },
+     {
+      "path": "models/sakura/preview/spin_19.jpg",
+      "size": 92520,
+      "sha256": "f6c06fa8687cee17fb4fb9f5ef28b218a1bd8b96e761e2f433c8aaffab068aae"
+     },
+     {
+      "path": "models/sakura/preview/spin_20.jpg",
+      "size": 94797,
+      "sha256": "ae0e497b83a3c907434c06543fff0efc374f7a1bd8a8f94eff1e17b01183adab"
+     },
+     {
+      "path": "models/sakura/preview/spin_21.jpg",
+      "size": 96143,
+      "sha256": "06b881dd6b9ac7673cd5f89a09521ef6970a6a02d499563d299c969f2186c3de"
+     },
+     {
+      "path": "models/sakura/preview/spin_22.jpg",
+      "size": 97294,
+      "sha256": "f6bec81aaf249568cfa08b5884f130421a72b808501bc9155d656b25e48350f1"
+     },
+     {
+      "path": "models/sakura/preview/spin_23.jpg",
+      "size": 98005,
+      "sha256": "9279a16f679513cfe26bf05b700484e0058b1b48ba0b52c506e210cb9c4d1d5e"
+     },
+     {
+      "path": "models/sakura/preview/spin_24.jpg",
+      "size": 98117,
+      "sha256": "58bc7913596f059c67cd1dfdde01d8708653543ceadc8067088a073d0c2102f0"
+     },
+     {
+      "path": "models/sakura/preview/spin_25.jpg",
+      "size": 98611,
+      "sha256": "303ba70fc7e95546fba8996d2f4d8120cf264d22713935abdb398df49efb6a10"
+     },
+     {
+      "path": "models/sakura/preview/spin_26.jpg",
+      "size": 98648,
+      "sha256": "2a144d943ec1211e2d38e959acd8681e3d73c6fdb4325b76dc3f26b56790466f"
+     },
+     {
+      "path": "models/sakura/preview/spin_27.jpg",
+      "size": 98432,
+      "sha256": "f9d48d900655ca2109e22996eccbde4d30e4f3cb7f4e1caafe6bbf6f31f5a76b"
+     },
+     {
+      "path": "models/sakura/preview/spin_28.jpg",
+      "size": 98128,
+      "sha256": "97c2f50a369ea271974f8960d424c50c74cf12da87e71990be88c81c072b7fcc"
+     },
+     {
+      "path": "models/sakura/preview/spin_29.jpg",
+      "size": 97670,
+      "sha256": "de20dff9b639f766e6fcddee35f4f12e7ed6d5f29573cd92d3db9fd6d27be5a2"
+     },
+     {
+      "path": "models/sakura/preview/spin_30.jpg",
+      "size": 96230,
+      "sha256": "efb8b88a88f81235a43be30b0f77ae3f5eeaca8ffaa3878365ea21b37dff5d20"
+     },
+     {
+      "path": "models/sakura/preview/spin_31.jpg",
+      "size": 95468,
+      "sha256": "6343511a6c4a7ac1b22afdbea505eaeb6725bed834284e8c0b0d2096a001f72a"
+     },
+     {
+      "path": "models/sakura/preview/spin_32.jpg",
+      "size": 94012,
+      "sha256": "f2c8fca18c305d2addca61cb7f675c0123780fddd6e19257626e40c27f5bf08d"
+     },
+     {
+      "path": "models/sakura/preview/spin_33.jpg",
+      "size": 92663,
+      "sha256": "411b63ff8a1a4a5567a443c271e1486e91982ffc753091a637d99c6c5d8c13f4"
+     },
+     {
+      "path": "models/sakura/preview/spin_34.jpg",
+      "size": 90916,
+      "sha256": "ad25e249c4072b3e99e8019fc8ce1eb014d1dfcaaefb5482ff6bd1ba2dfcc1f2"
+     },
+     {
+      "path": "models/sakura/preview/spin_35.jpg",
+      "size": 89238,
+      "sha256": "b509c09d75330837a6a4a6f8d55dd5ab4f569dfc4e75910d4cba4196e7b5e264"
+     },
+     {
+      "path": "models/sakura/preview/spin_36.jpg",
+      "size": 86935,
+      "sha256": "4302df0915b462cfeb4a1efb82929e4960d620d440a984d4fe445fd579fc0e99"
+     },
+     {
+      "path": "models/sakura/preview/spin_37.jpg",
+      "size": 84479,
+      "sha256": "69762aa15df64181ad3638483ceacaa4b87cf161a1c963de18768a490f6634dd"
+     },
+     {
+      "path": "models/sakura/preview/spin_38.jpg",
+      "size": 81668,
+      "sha256": "4426f9f10fcac30f34570cf34818263265cb70029b58831ad031a8a1ce30930f"
+     },
+     {
+      "path": "models/sakura/preview/spin_39.jpg",
+      "size": 78905,
+      "sha256": "09b01ed3724ae741ec236b2be46eb99ae17b00f3aa46ebc3706100804ee0d8e7"
+     },
+     {
+      "path": "models/sakura/preview/spin_40.jpg",
+      "size": 75613,
+      "sha256": "8c052734957f54ee50a5a3d18c0a5bb516c9ad3af7c4f9fd075c1e36b3c17469"
+     },
+     {
+      "path": "models/sakura/preview/spin_41.jpg",
+      "size": 72067,
+      "sha256": "842a0cf63fbe2413a32e8fffcf004a824e72318c926e5af241795f362547765d"
+     },
+     {
+      "path": "models/sakura/preview/spin_42.jpg",
+      "size": 67914,
+      "sha256": "e286c6d7243548e27be712a043bd9ced46b5dd03cef122bf5ee4b3113616800a"
+     },
+     {
+      "path": "models/sakura/preview/spin_43.jpg",
+      "size": 64189,
+      "sha256": "f4b222f21f07c5fa07e57e82e9342d7f9312bbbcb5e94b3050af445592750fcd"
+     },
+     {
+      "path": "models/sakura/preview/spin_44.jpg",
+      "size": 61055,
+      "sha256": "e411b1ff1831e774f57cf6e8d006531578d737c2caae9ca4a20dc561ec3380c6"
+     },
+     {
+      "path": "models/sakura/preview/spin_45.jpg",
+      "size": 61090,
+      "sha256": "ce2c614aa08c6f5b68050c870bf6b7ac96cebb0a2710774ec01e73837f434619"
+     },
+     {
+      "path": "models/sakura/preview/spin_46.jpg",
+      "size": 61768,
+      "sha256": "367b97cfc50bb2874e94aaff280e4e36657bea1b8d64242a355d2945d4fa2328"
+     },
+     {
+      "path": "models/sakura/preview/spin_47.jpg",
+      "size": 65516,
+      "sha256": "222544b213f9152a4cc1e9ca29fdc4f90e154b010465eb3c5c39273a7ddab51f"
+     },
+     {
+      "path": "models/sakura/preview/spin_48.jpg",
+      "size": 69846,
+      "sha256": "b7d888fe12bf7506ac36892b0f02dce493d2bf7729fa6bb63eb9c7dbf5784f72"
+     },
+     {
+      "path": "models/sakura/preview/spin_49.jpg",
+      "size": 74950,
+      "sha256": "ed337cf82122f1ff79ac84359a1dfea68c53a2f2ab093b73211e0ae29d19989a"
+     },
+     {
+      "path": "models/sakura/preview/spin_50.jpg",
+      "size": 79245,
+      "sha256": "157466ab750f2adb1c3e5fc149ad8db8e0eb545161a9e0caa1d5d7622ebbc2d2"
+     },
+     {
+      "path": "models/sakura/preview/spin_51.jpg",
+      "size": 83065,
+      "sha256": "1a4d8781b38dc9e5372442ba3c31b6aa114bbaee1d65bbf95d3fb77f2222a0c9"
+     },
+     {
+      "path": "models/sakura/preview/spin_52.jpg",
+      "size": 85985,
+      "sha256": "c9a1702ff29ff73668072c43cbbb2f667aa12925912a56d408274a069e3c04b8"
+     },
+     {
+      "path": "models/sakura/preview/spin_53.jpg",
+      "size": 89062,
+      "sha256": "2e4eb36240b5567224b1afb47951878d6db94bee44fcc989d64c732731455d84"
+     },
+     {
+      "path": "models/sakura/preview/spin_54.jpg",
+      "size": 91701,
+      "sha256": "9d40160116351e37455d58dcf4984e48994ae9eb48f4044ba69264b7ac6fee2e"
+     },
+     {
+      "path": "models/sakura/preview/spin_55.jpg",
+      "size": 93872,
+      "sha256": "aa8ce44cba5240a06aa31d8d96a9b8f4262613abeec41ab793cba75a66b940b4"
+     },
+     {
+      "path": "models/sakura/preview/spin_56.jpg",
+      "size": 95614,
+      "sha256": "420630d4a0fe74d9d37558d5a85df1fba737c0b7c8e44b15ac69ff39c47e630b"
+     },
+     {
+      "path": "models/sakura/preview/spin_57.jpg",
+      "size": 97357,
+      "sha256": "f7973174e9bc0a527387dea7f814f3bc7c825ad35a79c9d42644f27c873fa547"
+     },
+     {
+      "path": "models/sakura/preview/spin_58.jpg",
+      "size": 98756,
+      "sha256": "35f21458e1bc4bd2feffa2f7526b633a09818860cf44c2ff16acbcaff3c9bbdd"
+     },
+     {
+      "path": "models/sakura/preview/spin_59.jpg",
+      "size": 100001,
+      "sha256": "e5dae16cd3e5e21fe7b6a2764c2c50c5a6d0c409b61cccb8475094809042e6a1"
+     },
+     {
+      "path": "models/sakura/preview/spin_60.jpg",
+      "size": 101015,
+      "sha256": "477b94a29990462ebe7e68dd5f65818d8f415528f9d440177495ac289ff9478a"
+     },
+     {
+      "path": "models/sakura/preview/spin_61.jpg",
+      "size": 102068,
+      "sha256": "7b99e7d20d00c9dc8a724591922f84d7ca015bf182da06eb5909bd659b157f30"
+     },
+     {
+      "path": "models/sakura/preview/spin_62.jpg",
+      "size": 102417,
+      "sha256": "9b6fa493c19c3df8bc1d1dc6edbcce4089efc1bf30be763a75730eda04c4907a"
+     },
+     {
+      "path": "models/sakura/preview/spin_63.jpg",
+      "size": 102582,
+      "sha256": "981c30dacc0b4055e727c5fe11a9230df808d55963b40fac55f8a8f34ada1d58"
+     },
+     {
+      "path": "models/sakura/preview/spin_64.jpg",
+      "size": 102582,
+      "sha256": "08a78410dc6d76c1842c710d071f7104a177767b2d36b549cf8f78c7e16503a8"
+     },
+     {
+      "path": "models/sakura/preview/spin_65.jpg",
+      "size": 102682,
+      "sha256": "4574ae78e7ed277dcf67651b8974766dcf56d42ea244b5da3ac31ce54da689b6"
+     },
+     {
+      "path": "models/sakura/preview/spin_66.jpg",
+      "size": 102302,
+      "sha256": "1e7e7ef3f83e52072725b0c8e5ac1400ce350dcf713d5abc2529168fa6e5a886"
+     },
+     {
+      "path": "models/sakura/preview/spin_67.jpg",
+      "size": 101804,
+      "sha256": "0b292859ff524145e14ac35d14c375a5cb3d65961ac82299a60d1f82ab06f3c7"
+     },
+     {
+      "path": "models/sakura/preview/spin_68.jpg",
+      "size": 101000,
+      "sha256": "df4c85ad17ec0f2be10c12800704c40bf1a27d89080644d868cf107e1efe98cc"
+     },
+     {
+      "path": "models/sakura/preview/spin_69.jpg",
+      "size": 99466,
+      "sha256": "ebba52e172d677e347bed4080d54416a90e34194bd9e34b3b8c50c2fac2cbdfe"
+     },
+     {
+      "path": "models/sakura/preview/spin_70.jpg",
+      "size": 97699,
+      "sha256": "56c6247c49f737de9f8ee9e694baf8c07555a3a2244c9cc17bc710beae73a140"
+     },
+     {
+      "path": "models/sakura/preview/spin_71.jpg",
+      "size": 95600,
+      "sha256": "9b0fa6317f135034d1c6195244204397983d2be8fa7b29484a90a7ffba506e22"
+     }
+    ],
+    "shots": [
+     {
+      "title": "大灯",
+      "path": "models/sakura/preview/shot_lights.jpg",
+      "size": 83941,
+      "sha256": "838671fdcdb42632e4e3038c831e5f6c28fd470e79412ab915487f0ac6e30da9"
+     },
+     {
+      "title": "刹车",
+      "path": "models/sakura/preview/shot_brake.jpg",
+      "size": 80338,
+      "sha256": "7f66e74508652d4e9a1a36f5b57f663c503fe51fbbd1a560aa991526f715d19b"
+     },
+     {
+      "title": "转向",
+      "path": "models/sakura/preview/shot_turn.jpg",
+      "size": 96347,
+      "sha256": "1595bc56dea0d0499ad4b8f11ec6515f6ead768d1e429b1f38196e6ad304b77c"
+     },
+     {
+      "title": "倒车",
+      "path": "models/sakura/preview/shot_reverse.jpg",
+      "size": 74017,
+      "sha256": "5e75c67f1746d5fc72a6e8f04db5b0bf06d917a8cb9ac19b9aea8fd347f0eef8"
+     },
+     {
+      "title": "车门",
+      "path": "models/sakura/preview/shot_doors.jpg",
+      "size": 80517,
+      "sha256": "469abe46eb75586e2fa0dc6a7f8f24dda0c4784889caea454e0f6d85e37da1e1"
+     },
+     {
+      "title": "前后备箱",
+      "path": "models/sakura/preview/shot_flaps.jpg",
+      "size": 96413,
+      "sha256": "d5c0e27926d2b46c6199922338d97d2f59c6aa03be3ca5dca881686e66444d6f"
+     },
+     {
+      "title": "充电盖",
+      "path": "models/sakura/preview/shot_charge_port.jpg",
+      "size": 189520,
+      "sha256": "40486441133921660dda3123faf5a48d70c8727cff47c3d627b6c07fae76d832"
+     },
+     {
+      "title": "前舱盖",
+      "path": "models/sakura/preview/shot_hood.jpg",
+      "size": 92865,
+      "sha256": "26743901df793416be20f5cbc574e643c4e7125386984616ff6b120253660eda"
+     },
+     {
+      "title": "后舱盖",
+      "path": "models/sakura/preview/shot_trunk.jpg",
+      "size": 85788,
+      "sha256": "29096d5bdfa31072b6b542ad1977b3a431643dbbda44606e1d115764c0412eae"
+     }
+    ]
+   },
+   "download_size": 12819449
+  }
+ ]
+}

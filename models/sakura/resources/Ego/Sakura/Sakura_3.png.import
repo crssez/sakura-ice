@@ -1,0 +1,11 @@
+[remap]
+
+importer="texture"
+type="StreamTexture"
+path.s3tc="res://.import/Sakura_3.png-3facb7f01b91532daf79240829623ad8.s3tc.stex"
+path="res://.import/Sakura_3.png-3facb7f01b91532daf79240829623ad8.s3tc.stex"
+
+[deps]
+
+source_file="res://Ego/Sakura/Sakura_3.png"
+dest_files=[ "res://.import/Sakura_3.png-3facb7f01b91532daf79240829623ad8.s3tc.stex" ]
