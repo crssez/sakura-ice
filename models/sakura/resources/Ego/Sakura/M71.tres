@@ -2,7 +2,7 @@
 
 [resource]
 params_cull_mode = 2
-albedo_color = Color( 0.04033, 0.0717, 0.09044, 1 )
+albedo_color = Color( 0.03299985, 0.0586628, 0.07399513, 1 )
 metallic = 0.1
 metallic_specular = 0.15
 roughness = 0.44

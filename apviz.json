@@ -7,7 +7,7 @@
    "version": "1.2",
    "author": "Christoph",
    "description": "珠光银双门跑车，配冰蓝线条和樱花涂装。左右蝴蝶门、前后舱盖、充电盖、车灯与车轮接入 Model 3 场景。",
-   "changes": "按车机渲染亮度下调材质，车漆底色系数调整至 0.09，降低玻璃、轮胎和灯饰反光，改善整车过曝发白。",
+   "changes": "中性白涂装，车漆系数 0.09，恢复默认镜面反射并统一受光材质的亮度。",
    "requires": {
     "cars": [
      "MODEL_3"
@@ -42,12 +42,12 @@
     {
      "path": ".import/Sakura_7.png-a16310a8d8f085251466eab772056034.s3tc.stex",
      "size": 11184844,
-     "sha256": "0ad2ba91c53aaf5c4b6fea493ecec419462ba9df8f8efd452f680e11ebcbec0e"
+     "sha256": "b99cfd18c16fe66d116603ed8d641343ea3dd61bec9d890488b0ec5d331d17a6"
     },
     {
      "path": ".import/Sakura_8.png-3b2171feaa3756a58a60424dc1090d78.s3tc.stex",
      "size": 1398140,
-     "sha256": "98aab5120380a74e3f4d84636b0194faa78f01f7c10ead0834e012321b08c489"
+     "sha256": "a89dbda090839bcfd5ad328eea24f9c647be051a7904c9705138d5c0c9d2cc90"
     },
     {
      "path": "Ego/3/Model_3.tscn",
@@ -181,253 +181,253 @@
     },
     {
      "path": "Ego/Sakura/M0.tres",
-     "size": 202,
-     "sha256": "ced22bcf2c8f42986a3f490376ff867d6d0a0dd282375e2421528f512c7c1a39"
+     "size": 212,
+     "sha256": "a7ada86e56603589ed9808fc127f4d76a1f3b5f9d13bf951da102b20adb57005"
     },
     {
      "path": "Ego/Sakura/M1.tres",
      "size": 197,
-     "sha256": "c14f43b512c4ef77c3aa9bba96a171a0a7c7d893505d42ec6e3cc25244a96950"
+     "sha256": "11a98e2346858b060ebc9d4ed4fe7c293e0c20ab91431b3075b0a636632c8986"
     },
     {
      "path": "Ego/Sakura/M10.tres",
-     "size": 209,
-     "sha256": "ccc79a62712fff2e134ea39fd35993443f431d336ed6da6958126e861930e45c"
+     "size": 215,
+     "sha256": "1a0c75779ecbf275cd80d6d769d60409480fcd6d514a84fdbe0e099a20a662d8"
     },
     {
      "path": "Ego/Sakura/M11.tres",
-     "size": 201,
-     "sha256": "db7a888826fc7a865cdbae2edbbb546c798a1f878f830114abf9e7d6e4bf4e48"
+     "size": 212,
+     "sha256": "5db90f65a53a5a10d21ba6d3e978c9b2f9228bce0c7bcd94bab1d693a49fce02"
     },
     {
      "path": "Ego/Sakura/M12.tres",
      "size": 301,
-     "sha256": "2ddb87c3aaa0891036841d774278660699a4bdba481dc5d2a9b05618156b331d"
+     "sha256": "618f3191edb58bb3b02c453e114fb17a039eabf13e095bfe629bb9a8a1cb0288"
     },
     {
      "path": "Ego/Sakura/M13.tres",
-     "size": 305,
-     "sha256": "d4b10491c6256dbb0e2a21d0f0b46ac3798daebaaf02a1deb1b43b096560f245"
+     "size": 308,
+     "sha256": "1aa9012ef10cfb9d0b9b89f5b0f9ae640860ff23938f4c46f07807f218b5fe4a"
     },
     {
      "path": "Ego/Sakura/M16.tres",
      "size": 197,
-     "sha256": "24863ebd60c4d3fd2cbd1c9a899f87d9eb9ac1aa9a79856aec667d03fbf50d84"
+     "sha256": "61af7b67f9feaa8dd5283c156290273ca21389fe062449373a0a528ebcb96268"
     },
     {
      "path": "Ego/Sakura/M17.tres",
-     "size": 241,
-     "sha256": "a7ae20cbcc05f33f040414e428712289ea034dc1f77fef060860827df551075b"
+     "size": 250,
+     "sha256": "9ca26a1361e4dfcd9f9f474392e09d344b45272dcc489fc16a5785cd4789185b"
     },
     {
      "path": "Ego/Sakura/M2.tres",
-     "size": 210,
-     "sha256": "1f47fe6fd4c856a2ccfe6f6f532bf7928ce5da5289f6a9f0b526af8b38567b7e"
+     "size": 219,
+     "sha256": "bb0b5eeabe4b5969e3b089154c86076a61c6329a0a09b8b12a1d055afe172a45"
     },
     {
      "path": "Ego/Sakura/M20.tres",
-     "size": 237,
-     "sha256": "d2d4f5fb18ca880cbfca00d5004a5ccb8f4a3bfd3ee04b3fb2dc8e5d6d175fad"
+     "size": 246,
+     "sha256": "4f8dedd3f5e8cdcc8f964166f9325883cc30d34b7daeff87a7b2eea501c907e2"
     },
     {
      "path": "Ego/Sakura/M23.tres",
      "size": 194,
-     "sha256": "8ccf9975476c584108fa79c197da0b7851eb71619982138d8223a1f39f52ec74"
+     "sha256": "94e3f02a48ab0e3cf7ffb5e324f511693fa8766fbc07737af32ce495d4c179c6"
     },
     {
      "path": "Ego/Sakura/M25.tres",
-     "size": 203,
-     "sha256": "abcec95691669dc6937d63a32f33be278a87f890c7ddbda5e70c2d01d7025584"
+     "size": 212,
+     "sha256": "875ce6c673afd6ff3b033a14724b3cb6d75893343d70c9a8db5232f2967a2c99"
     },
     {
      "path": "Ego/Sakura/M3.tres",
-     "size": 203,
-     "sha256": "81f8c83f7c5c8ebabc995ef73b0267d27d087c36974bd1f4ebc196984be7e2d8"
+     "size": 212,
+     "sha256": "b098190f58f00b83c1a520d678bdfc15c2bbc82af1845f0ec959fae6ce5d0822"
     },
     {
      "path": "Ego/Sakura/M30.tres",
-     "size": 203,
-     "sha256": "737463fbb6f82dc5b19a479b2a420b837754f7b9a3b938c2080934b4a26063ac"
+     "size": 212,
+     "sha256": "4c7db4f8219bb7e7fc997d0cd227d10f58efd6d2615a90893744b55ae603c7a8"
     },
     {
      "path": "Ego/Sakura/M31.tres",
-     "size": 302,
-     "sha256": "9f8b933b37114652987866e5ed515f2ae04eb1318e17c46b78240cd3c2b7b660"
+     "size": 310,
+     "sha256": "99767f194816c69835ff38843bbe0a73a88bcef7be7410a6e5f336ee93d3fe81"
     },
     {
      "path": "Ego/Sakura/M32.tres",
-     "size": 296,
-     "sha256": "7a9c3d7931fae1764c37634cc71be0e037a74b69f71981e38c63ab717a3741ff"
+     "size": 305,
+     "sha256": "da448d8b1fec29886bd846242d9925e630c1032d919922d4ec8f3b04ba592f36"
     },
     {
      "path": "Ego/Sakura/M33.tres",
-     "size": 301,
-     "sha256": "2ecec5dbed77ab3956d1eef2ea4a9be95579bddcacbfc1b40b52fb12f5b75247"
+     "size": 276,
+     "sha256": "7e6d9157ae1447954ac5d6db42b7967c5257cf44353e503f54f25ed3df5adfa8"
     },
     {
      "path": "Ego/Sakura/M4.tres",
-     "size": 307,
-     "sha256": "6cf2a6148b8c29e5c902feb27a70105cf55653eb5b764e72b387ebd4923953f9"
+     "size": 316,
+     "sha256": "0d510d9b52a777c77de297ec326a84070100bd0145b659d69f3cd1aeb5e87d9c"
     },
     {
      "path": "Ego/Sakura/M40.tres",
-     "size": 202,
-     "sha256": "f6a1fbe7c2d46fcb1f898a877b2b45099a7ea7e8a45b6e5d9a5bedda49bab0f2"
+     "size": 212,
+     "sha256": "bb3a0aad1a4758b0ef1a1b19d8855dc1c766c2ec3824401342958df69c10b577"
     },
     {
      "path": "Ego/Sakura/M41.tres",
-     "size": 202,
-     "sha256": "f6a1fbe7c2d46fcb1f898a877b2b45099a7ea7e8a45b6e5d9a5bedda49bab0f2"
+     "size": 212,
+     "sha256": "bb3a0aad1a4758b0ef1a1b19d8855dc1c766c2ec3824401342958df69c10b577"
     },
     {
      "path": "Ego/Sakura/M42.tres",
-     "size": 202,
-     "sha256": "f6a1fbe7c2d46fcb1f898a877b2b45099a7ea7e8a45b6e5d9a5bedda49bab0f2"
+     "size": 212,
+     "sha256": "bb3a0aad1a4758b0ef1a1b19d8855dc1c766c2ec3824401342958df69c10b577"
     },
     {
      "path": "Ego/Sakura/M43.tres",
-     "size": 202,
-     "sha256": "f6a1fbe7c2d46fcb1f898a877b2b45099a7ea7e8a45b6e5d9a5bedda49bab0f2"
+     "size": 212,
+     "sha256": "bb3a0aad1a4758b0ef1a1b19d8855dc1c766c2ec3824401342958df69c10b577"
     },
     {
      "path": "Ego/Sakura/M46.tres",
-     "size": 206,
-     "sha256": "c5be3f880aa8e613325a763538bf1cb7c47649df1e9a2b5b1c0b7e6ae594d7e3"
+     "size": 215,
+     "sha256": "116936d812b3689afbf1e39c7a358bf77ab686bd7ee9b555b696b006baca0ff3"
     },
     {
      "path": "Ego/Sakura/M47.tres",
-     "size": 194,
-     "sha256": "5e10e42457b5f8013466c352e0b86f42367754684d43f17323ad819f80105603"
+     "size": 197,
+     "sha256": "ea2b724441aec3c0e2782b0013dedfa5a87b74bb58f3bae51aae99f10c85603a"
     },
     {
      "path": "Ego/Sakura/M48.tres",
-     "size": 194,
-     "sha256": "5e10e42457b5f8013466c352e0b86f42367754684d43f17323ad819f80105603"
+     "size": 197,
+     "sha256": "ea2b724441aec3c0e2782b0013dedfa5a87b74bb58f3bae51aae99f10c85603a"
     },
     {
      "path": "Ego/Sakura/M5.tres",
-     "size": 200,
-     "sha256": "5b5025c29d727067dd9b4094328ac554d3b0347a2dcde84a4304edd3de92a3e4"
+     "size": 209,
+     "sha256": "d4e2ecf66d2e90990791c11465101e3dac1b80b0a821202172068c0b932da9cb"
     },
     {
      "path": "Ego/Sakura/M58.tres",
-     "size": 204,
-     "sha256": "b0a49c0e913011b72dda631d977c2e5e57ed3c4aec2451297214d717d5a106af"
+     "size": 213,
+     "sha256": "cf034786a11e56b7e9437c935a56602d39f6258a423faec489f34de96d64d432"
     },
     {
      "path": "Ego/Sakura/M59.tres",
-     "size": 204,
-     "sha256": "b0a49c0e913011b72dda631d977c2e5e57ed3c4aec2451297214d717d5a106af"
+     "size": 213,
+     "sha256": "cf034786a11e56b7e9437c935a56602d39f6258a423faec489f34de96d64d432"
     },
     {
      "path": "Ego/Sakura/M6.tres",
-     "size": 301,
-     "sha256": "b86141bca58430e93cd986413831d4698aa586a1cbc0f743bd15c56960f0d644"
+     "size": 276,
+     "sha256": "a2834baafa30fa9fe617385e300a0e7694fbae0c76c18ae5aa4f3dca39308c54"
     },
     {
      "path": "Ego/Sakura/M60.tres",
-     "size": 204,
-     "sha256": "b0a49c0e913011b72dda631d977c2e5e57ed3c4aec2451297214d717d5a106af"
+     "size": 213,
+     "sha256": "cf034786a11e56b7e9437c935a56602d39f6258a423faec489f34de96d64d432"
     },
     {
      "path": "Ego/Sakura/M61.tres",
-     "size": 204,
-     "sha256": "b0a49c0e913011b72dda631d977c2e5e57ed3c4aec2451297214d717d5a106af"
+     "size": 213,
+     "sha256": "cf034786a11e56b7e9437c935a56602d39f6258a423faec489f34de96d64d432"
     },
     {
      "path": "Ego/Sakura/M62.tres",
-     "size": 203,
-     "sha256": "0a290ebb6cda40e762642f033594baf4b005043a1aebdd07f20644b2b1281feb"
+     "size": 212,
+     "sha256": "d88271c2d6d62e53c88873fb2e8f061dc58e64ffe47bdd027d85695e875896c3"
     },
     {
      "path": "Ego/Sakura/M63.tres",
-     "size": 203,
-     "sha256": "0a290ebb6cda40e762642f033594baf4b005043a1aebdd07f20644b2b1281feb"
+     "size": 212,
+     "sha256": "d88271c2d6d62e53c88873fb2e8f061dc58e64ffe47bdd027d85695e875896c3"
     },
     {
      "path": "Ego/Sakura/M64.tres",
-     "size": 203,
-     "sha256": "0a290ebb6cda40e762642f033594baf4b005043a1aebdd07f20644b2b1281feb"
+     "size": 212,
+     "sha256": "d88271c2d6d62e53c88873fb2e8f061dc58e64ffe47bdd027d85695e875896c3"
     },
     {
      "path": "Ego/Sakura/M65.tres",
-     "size": 203,
-     "sha256": "0a290ebb6cda40e762642f033594baf4b005043a1aebdd07f20644b2b1281feb"
+     "size": 212,
+     "sha256": "d88271c2d6d62e53c88873fb2e8f061dc58e64ffe47bdd027d85695e875896c3"
     },
     {
      "path": "Ego/Sakura/M68.tres",
-     "size": 203,
-     "sha256": "247aad2c88fdac119d86f4c1f4ae6b9f05b97732720d83f9079a64e75ccd4832"
+     "size": 212,
+     "sha256": "208655b91481f703ef7e32e0574a1faa12116b28b3816fe4bcd23b456242b541"
     },
     {
      "path": "Ego/Sakura/M69.tres",
-     "size": 199,
-     "sha256": "1bd5c56bdab618a9b3ccfce6101bbea1ddacd72ff740ce3d84f6e57294cf4350"
+     "size": 209,
+     "sha256": "a287374feeebaad5588e9a8f601d728ccdef11facb2136ebe3f5ef0794a86cd1"
     },
     {
      "path": "Ego/Sakura/M7.tres",
      "size": 298,
-     "sha256": "545444e3d2024a0a0cefffb6ec736587eecf0044dc408537c034433f0af7c81a"
+     "sha256": "9115d1d28eaa0908e0f1a50f5ca6d5e99699f44e15b53995ac20c0fad7021db5"
     },
     {
      "path": "Ego/Sakura/M70.tres",
-     "size": 203,
-     "sha256": "a9b334fffa0893c330fe484b2c1eed419767d0b387ef1150caecf4e548cc77eb"
+     "size": 212,
+     "sha256": "158dc213cd938a2cd376e6915cc1198ba030abd077788c84f8787d23c8e7f0e7"
     },
     {
      "path": "Ego/Sakura/M71.tres",
-     "size": 288,
-     "sha256": "4284424ac0c2df6411e84f14ee0f8a1fa669ba7626a5b2fa48dd1b78b1b79db5"
+     "size": 297,
+     "sha256": "db60143c5d9f056c1cef22c45faca3109156abd759038e75958c2bf6c8232bfa"
     },
     {
      "path": "Ego/Sakura/M72.tres",
-     "size": 301,
-     "sha256": "b86141bca58430e93cd986413831d4698aa586a1cbc0f743bd15c56960f0d644"
+     "size": 276,
+     "sha256": "a2834baafa30fa9fe617385e300a0e7694fbae0c76c18ae5aa4f3dca39308c54"
     },
     {
      "path": "Ego/Sakura/M73.tres",
-     "size": 301,
-     "sha256": "b86141bca58430e93cd986413831d4698aa586a1cbc0f743bd15c56960f0d644"
+     "size": 276,
+     "sha256": "a2834baafa30fa9fe617385e300a0e7694fbae0c76c18ae5aa4f3dca39308c54"
     },
     {
      "path": "Ego/Sakura/M74.tres",
-     "size": 301,
-     "sha256": "b86141bca58430e93cd986413831d4698aa586a1cbc0f743bd15c56960f0d644"
+     "size": 276,
+     "sha256": "a2834baafa30fa9fe617385e300a0e7694fbae0c76c18ae5aa4f3dca39308c54"
     },
     {
      "path": "Ego/Sakura/M75.tres",
-     "size": 301,
-     "sha256": "b86141bca58430e93cd986413831d4698aa586a1cbc0f743bd15c56960f0d644"
+     "size": 276,
+     "sha256": "a2834baafa30fa9fe617385e300a0e7694fbae0c76c18ae5aa4f3dca39308c54"
     },
     {
      "path": "Ego/Sakura/M76.tres",
-     "size": 301,
-     "sha256": "b86141bca58430e93cd986413831d4698aa586a1cbc0f743bd15c56960f0d644"
+     "size": 276,
+     "sha256": "a2834baafa30fa9fe617385e300a0e7694fbae0c76c18ae5aa4f3dca39308c54"
     },
     {
      "path": "Ego/Sakura/M77.tres",
-     "size": 198,
-     "sha256": "1748804870597283a86d3a14a3a50010d3e419ef3a22f7211a5822586e9008b8"
+     "size": 209,
+     "sha256": "e0b5ed4dce44818d50a7decd77bdcbe56315785a714f5679626356daf6accacf"
     },
     {
      "path": "Ego/Sakura/M78.tres",
-     "size": 202,
-     "sha256": "8428faa7dfdd06e88e898e00e8fc74dff2a99252876bb384bdf86226e16da3a8"
+     "size": 211,
+     "sha256": "5a1e3738a9343db12ce701c18f92116a02e4cac6dba799e48e71a9490b219575"
     },
     {
      "path": "Ego/Sakura/M79.tres",
-     "size": 201,
-     "sha256": "2fbf1120251aa5b0beeecb8a5c3234ac81372b2ea89589642981bee0dabc8179"
+     "size": 211,
+     "sha256": "b8a1da0e0b24ac116bffa035380e4102f55ee5699c1896a5a10ea5a974ce7fb6"
     },
     {
      "path": "Ego/Sakura/M8.tres",
-     "size": 237,
-     "sha256": "cd17c1da2ddc717d104faf41df726db7c0e35402c537c45886c53fd338f49a1e"
+     "size": 246,
+     "sha256": "1e0564bed5b5bfaeb52dcf6d412b99690bd01798c2097685d6dab5015da5ad52"
     },
     {
      "path": "Ego/Sakura/M80.tres",
-     "size": 289,
-     "sha256": "52f7746bf47ec9d89f3346521823019ea892cb67138b81fcba6d2db9db6d2992"
+     "size": 298,
+     "sha256": "9e61a13e8ad16ab9e2ee128e820150b0b61f8b9c489988f801bc62399c9443cc"
     },
     {
      "path": "Ego/Sakura/M81.tres",
@@ -456,8 +456,8 @@
     },
     {
      "path": "Ego/Sakura/M9.tres",
-     "size": 206,
-     "sha256": "09d5e97451d42d5895a6d837b1b5f8c3dc2552448a5e352c6758275363569d38"
+     "size": 215,
+     "sha256": "80a4c944bdcfaa62178878c0cff2454c137a32fd45783c84cdaacc9e28c7757a"
     },
     {
      "path": "Ego/Sakura/Reverse_Lights_Left.mesh",
@@ -969,7 +969,7 @@
      }
     ]
    },
-   "download_size": 12067442
+   "download_size": 11897126
   }
  ]
 }
