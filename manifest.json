@@ -1,0 +1,130 @@
+{
+  "format": "standalone-3d/1",
+  "id": "sakura",
+  "name": "Sakura Ice Roadster",
+  "version": "1.0",
+  "author": "Christoph",
+  "model": "Sakura-Ice-Refined.glb",
+  "animations": [
+    "Wheel Roll",
+    "Steering",
+    "Door Left",
+    "Door Right",
+    "Rear Hatch",
+    "Front Trunk",
+    "Charge Port"
+  ],
+  "preview_count": 12,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 46,
+      "sha256": "4bd525586063d2f9f5f77d73b1ced49854b46eb8209e1971250d5c241c023691"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1372,
+      "sha256": "c97e6f3b9e88e09fb143dcfb3f7b42d92a14e05d196a86168ce539c325f3beee"
+    },
+    {
+      "path": "Sakura-Ice-Refined.glb",
+      "bytes": 12148500,
+      "sha256": "184e23594be852956261c5fafc4ccdde5645e712b0225052be1ef6e8429c0a95"
+    },
+    {
+      "path": "Sakura-Ice-Uncut-Reference.glb",
+      "bytes": 12148376,
+      "sha256": "8398a71b4606ee313730566113580f803e51e1872241822af8940bf5f04fb3c1"
+    },
+    {
+      "path": "Showroom.gd",
+      "bytes": 1216,
+      "sha256": "a11f8f304e8be0fa805b9583552c788824d32a07f6b4f54a10da36bd328a633a"
+    },
+    {
+      "path": "Showroom.tscn",
+      "bytes": 622,
+      "sha256": "09a34778e0224ad7fe059090d9d5b24c737795797340b5d90b1083039e569b0c"
+    },
+    {
+      "path": "preview/shot_cabin.jpg",
+      "bytes": 52044,
+      "sha256": "735e7a6f0a32bbb291806d61a161d6dbc4d1e263b0b54d35c957e9470345f212"
+    },
+    {
+      "path": "preview/shot_charge.jpg",
+      "bytes": 51704,
+      "sha256": "cebe3c150cbefd7a03878927481d528472da0094cb9039c70ef2a05003e123f0"
+    },
+    {
+      "path": "preview/shot_closed.jpg",
+      "bytes": 54471,
+      "sha256": "a86f9b75e72b469e4f16e271c3dd213768874af4bb9999f7d5a0b68a40d4228e"
+    },
+    {
+      "path": "preview/shot_door_left.jpg",
+      "bytes": 57499,
+      "sha256": "a0f37d39db4ec6cf96dcf2fdc03654cd49a17e510d4125e85721943a4f1859c8"
+    },
+    {
+      "path": "preview/shot_door_right.jpg",
+      "bytes": 57087,
+      "sha256": "3cad954f4f306998634ad062da7fd3524c1d47c5e704bc2fa4b493bbe65679a7"
+    },
+    {
+      "path": "preview/shot_hatch.jpg",
+      "bytes": 54539,
+      "sha256": "733be2401553cb9cdbfbd623744ce80967e3c19aa23d19d2953f37cc311d913f"
+    },
+    {
+      "path": "preview/shot_hazards_front.jpg",
+      "bytes": 29757,
+      "sha256": "4bd41f6028148c9b74ba91ebdde87935ad5e2587d75f588bb6773fdd8cae4352"
+    },
+    {
+      "path": "preview/shot_hazards_rear.jpg",
+      "bytes": 28696,
+      "sha256": "c7e895d96e5028e62509291be75b5338a251d5e2eb78490c2785b0e8aca69eeb"
+    },
+    {
+      "path": "preview/shot_hood.jpg",
+      "bytes": 54038,
+      "sha256": "8ca3200d9b34ab52e9a311912721d7f495d737b662e9ed854a56ab08085e14f3"
+    },
+    {
+      "path": "preview/shot_left_turn.jpg",
+      "bytes": 51427,
+      "sha256": "1894ff6adb42caf60bea8d6f65b335fedb4ee531fc7d3de2bf2d30651120e0ce"
+    },
+    {
+      "path": "preview/shot_rear.jpg",
+      "bytes": 51696,
+      "sha256": "04550cb172f8bdd80d3ca4c227f34f8952b4120551e1c758d4fe0c8aab0554d5"
+    },
+    {
+      "path": "preview/shot_right_turn.jpg",
+      "bytes": 50522,
+      "sha256": "9a6216644d9cbf754485719bc370a8d1f467c0da9573b74b60699f263a2b0057"
+    },
+    {
+      "path": "preview.html",
+      "bytes": 7751,
+      "sha256": "d9f3bfdbfd931a545fe6a028a1d1e94955fa3957366a7c2affce120b6ce81cd3"
+    },
+    {
+      "path": "project.godot",
+      "bytes": 289,
+      "sha256": "13bf7d566f1332c9d151dc2b203a88a6903d491a801665c55a50170222b93fd5"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 610,
+      "sha256": "dd8ff38399e69032795193b1b14fdb2aeaa836d6beca2fb25f38cbd829613660"
+    }
+  ]
+}

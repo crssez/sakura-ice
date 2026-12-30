@@ -1,0 +1,11 @@
+config_version=4
+[application]
+config/name="Sakura Ice Roadster"
+run/main_scene="res://Showroom.tscn"
+[display]
+window/size/width=1280
+window/size/height=800
+[rendering]
+quality/driver/driver_name="GLES2"
+quality/filters/msaa=2
+environment/default_clear_color=Color( 0.14, 0.18, 0.25, 1 )
