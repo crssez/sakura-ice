@@ -2,12 +2,12 @@
  "format": 1,
  "models": [
   {
-   "id": "sakura",
-   "name": "Sakura Ice · 樱雪",
+   "id": "sakurafx",
+   "name": "Sakura Ice · 冰焰",
    "version": "1.2",
    "author": "Christoph",
-   "description": "珠光银双门跑车，配冰蓝线条和樱花涂装。左右蝴蝶门、前后舱盖、充电盖、车灯与车轮接入 Model 3 场景。",
-   "changes": "中性白涂装，车漆系数 0.09，恢复默认镜面反射并统一受光材质的亮度。",
+   "description": "中性白樱花涂装，双侧冰蓝焰纹投影与双钛色尾管。后轮持续转动时出现蓝白渐变尾烟，停转后淡出。",
+   "changes": "樱雪 1.2 中性白材质，增加侧投影、双尾管和后轮驱动的渐变尾烟。",
    "requires": {
     "cars": [
      "MODEL_3"
@@ -51,8 +51,8 @@
     },
     {
      "path": "Ego/3/Model_3.tscn",
-     "size": 51438,
-     "sha256": "993b91fae6b776dbee4e91a98cb5dcf511d97a0c622dcc8318953653829e590e"
+     "size": 51592,
+     "sha256": "9413221b14e5359828311ee9e61172d3e9f56ede725b22bc737d22bcefa05ca5"
     },
     {
      "path": "Ego/Sakura/BodyMesh.mesh",
@@ -138,6 +138,21 @@
      "path": "Ego/Sakura/Empty.mesh",
      "size": 748,
      "sha256": "50fd025e3e8fa17233aac13389a8debbd7a67aba14cb9ead9ad1319c054829c6"
+    },
+    {
+     "path": "Ego/Sakura/Flare/Flare.gd",
+     "size": 3948,
+     "sha256": "4fbf3629c1f74882390d1c53e7a8b5aa063deb096b43051aceac9be13dd40e8d"
+    },
+    {
+     "path": "Ego/Sakura/Flare/Plume.shader",
+     "size": 1099,
+     "sha256": "0ad45b79219c9007905dcd0df5d9c8893fde9af4178deea406bb0c855750ce38"
+    },
+    {
+     "path": "Ego/Sakura/Flare/Sill.shader",
+     "size": 1370,
+     "sha256": "088b383813270bd19bbf85528620537502125d95f395d512f07df088a7c5ef9c"
     },
     {
      "path": "Ego/Sakura/Fog_Lights_Front.mesh",
@@ -969,7 +984,7 @@
      }
     ]
    },
-   "download_size": 11897126
+   "download_size": 11900015
   }
  ]
 }

@@ -1,10 +1,16 @@
-# Sakura Ice · 樱雪
+# Sakura Ice · 冰焰
 
 **Model 3　/　1.2　/　Christoph**
 
 ## 1.2 中性白涂装
 
 车漆使用中性白底图，保留冰蓝线条、人物和樱花。车身、前后舱盖、车门与充电盖的底色系数均为 0.09，采用默认镜面反射，关闭清漆。灯组沿用原有动作和独立颜色，装饰发光强度为 0.08。
+
+## 冰焰特效
+
+分支订阅地址为 `https://github.com/crssez/sakura-ice/tree/ice-flare`。两个车侧投影位于门槛外侧。后扩散器上方布置双钛色尾管，尾烟从浅蓝、冰蓝、深蓝过渡到白色。
+
+`Ego/Sakura/Flare/Flare.gd` 读取两个后轮节点的局部旋转，连续采样到转动后显示尾烟，停转后淡出。投影和尾烟使用独立的透明材质。场景中原有的门、盖、转向、制动与车灯节点继续使用原路径。
 
 ## 造型参考图（上一版离线渲染）
 
@@ -20,7 +26,7 @@
 
 ## 资源与版本
 
-- 清单位于 `apviz.json`，模型标识为 `sakura`。
+- 清单位于 `apviz.json`，模型标识为 `sakurafx`。
 - 场景入口为 `models/sakura/resources/Ego/3/Model_3.tscn`。
 - 网格、轮毂、制动组件与材质位于 `models/sakura/resources/Ego/Sakura/`。
 - S3TC 纹理位于 `models/sakura/resources/.import/`。
