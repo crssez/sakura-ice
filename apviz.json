@@ -2,12 +2,12 @@
  "format": 1,
  "models": [
   {
-   "id": "sakurafx",
-   "name": "Sakura Ice · 冰焰",
-   "version": "1.5",
+   "id": "sakuraaero",
+   "name": "冰焰 · 气动测试",
+   "version": "0.1",
    "author": "Christoph",
-   "description": "中性白车漆，左右冰蓝地面投影，车尾扩散器处设有轮速联动的青蓝双尾焰。采用 Model 3 原厂玻璃着色器，白色底漆亮度上限默认 0.93。",
-   "changes": "提亮冷白底漆，保留人物与线条。双尾焰新增火星、马赫环、喷口辉光和加速冲击波。",
+   "description": "冰焰双尾焰与可升降尾翼。按轮位旋转估算减速，后盖打开时尾翼收起。",
+   "changes": "新增曲面尾翼、冰蓝后缘与双支杆，支持减速模拟和强制展开。",
    "requires": {
     "cars": [
      "MODEL_3"
@@ -51,8 +51,23 @@
     },
     {
      "path": "Ego/3/Model_3.tscn",
-     "size": 51592,
-     "sha256": "9413221b14e5359828311ee9e61172d3e9f56ede725b22bc737d22bcefa05ca5"
+     "size": 52069,
+     "sha256": "30769685d3e0a96f2bb105a4c98b412eea9b9da94c9593dd4b33e753d91bcc0c"
+    },
+    {
+     "path": "Ego/Sakura/Aero/Aero.gd",
+     "size": 5964,
+     "sha256": "50d42c8f0aad7e7efd5fc58a45d1e0a93f7123e6633d3570e3fb4ffeefe6451c"
+    },
+    {
+     "path": "Ego/Sakura/Aero/Blade.mesh",
+     "size": 36975,
+     "sha256": "1081a06a3b51b22cd7d57c00110509758760064fe45b4e6ef7d0e7d77c564fb2"
+    },
+    {
+     "path": "Ego/Sakura/Aero/Skin.shader",
+     "size": 502,
+     "sha256": "2fc3bb07da27368a6014b4d145e00543d5a179a7d61509f45c2e7c80764e62bd"
     },
     {
      "path": "Ego/Sakura/BodyMesh.mesh",
@@ -146,8 +161,8 @@
     },
     {
      "path": "Ego/Sakura/Flare/Flare.gd",
-     "size": 9340,
-     "sha256": "c569d9ff8bc107a9e1e859eeda045744b6aa5b5e58f0397c3f50e705191e7dd3"
+     "size": 9431,
+     "sha256": "2fdf6ded54e013a4c2426a7362c5e3d3a9088bc598b4ee28d7cd3a771b5c14fe"
     },
     {
      "path": "Ego/Sakura/Flare/Plume.shader",
@@ -1020,7 +1035,7 @@
      }
     ]
    },
-   "download_size": 11872137
+   "download_size": 11911209
   }
  ]
 }

@@ -1,5 +1,7 @@
 extends Spatial
 
+signal wheel_sample(rate, interval)
+
 const SILL = preload("res://Ego/Sakura/Flare/Sill.shader")
 const PLUME = preload("res://Ego/Sakura/Flare/Plume.shader")
 const OUTLET = Vector3(-2.228, 0.221, 0.370)
@@ -248,6 +250,7 @@ func _process(delta):
     var angle = _sample()
     if angle>0.0005 and delta>0.0 and delta<0.3:
         if age<=0.25:
+            emit_signal("wheel_sample",angle/age,age)
             # Angular speed is a visual proxy, never a vehicle speed reading.
             speed = lerp(speed,clamp(angle/age/26.0,0.0,1.0),0.38)
             flow = min(1.0,flow+max(0.5,delta*8.0))
