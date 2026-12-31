@@ -1,14 +1,14 @@
-# Sakura Ice · 冰焰
+# Sakura Ice · Aero
 
-**Model 3　/　1.4　/　Christoph**
+**0.1　/　Christoph**
 
-中性白车漆，左右冰蓝地面投影，车尾扩散器处设有轮速联动的青蓝双尾焰。
+中性白车漆，左右冰蓝地面投影，车尾扩散器处设有轮速联动的青蓝双尾焰，并配有可升降尾翼。
 
 ## 订阅
 
-[https://github.com/crssez/sakura-ice/tree/ice-flare](https://github.com/crssez/sakura-ice/tree/ice-flare)
+[https://github.com/crssez/sakura-ice/tree/ice-aero](https://github.com/crssez/sakura-ice/tree/ice-aero)
 
-模型 ID 为 `sakurafx`，分支为 `ice-flare`。清单位于 [apviz.json](apviz.json)。
+模型 ID 为 `sakuraaero`，分支为 `ice-aero`。清单位于 [apviz.json](apviz.json)。
 
 | 左前 45° | 左后 45° |
 | --- | --- |
@@ -30,10 +30,8 @@
 
 ## 资源
 
-- 场景入口为 `models/sakura/resources/Ego/3/Model_3.tscn`。
 - 模型资源位于 `models/sakura/resources/Ego/Sakura/`。
 - 订阅清单中的 72 张环绕图与 9 张状态图沿用早期造型预览。本页上方为 1.4 实际渲染。
-- 原厂资源包 SHA-256 为 `396334a82f0b08d415c5f3b04ecd714c40a89b6377d26198f65b8e3441e5a75a`。
 
 ## 署名
 
