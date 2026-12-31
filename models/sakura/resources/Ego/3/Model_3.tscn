@@ -1,4 +1,4 @@
-[gd_scene load_steps=72 format=2]
+[gd_scene load_steps=73 format=2]
 
 [ext_resource path="res://Ego/3/Objects/Headlights_Projections.obj" type="ArrayMesh" id=22]
 [ext_resource path="res://Ego/3/Objects/Floor.obj" type="ArrayMesh" id=26]
@@ -29,6 +29,7 @@
 [ext_resource path="res://Ego/Sakura/Brake_Lights_Center.mesh" type="ArrayMesh" id=209]
 [ext_resource path="res://Ego/Sakura/Brake_Lights_Left.mesh" type="ArrayMesh" id=210]
 [ext_resource path="res://Ego/Sakura/Brake_Lights_Right.mesh" type="ArrayMesh" id=211]
+[ext_resource path="res://Ego/Sakura/DoorTrim.tres" type="Material" id=243]
 [ext_resource path="res://Ego/Sakura/Door_LF.mesh" type="ArrayMesh" id=212]
 [ext_resource path="res://Ego/Sakura/Window_LF.mesh" type="ArrayMesh" id=213]
 [ext_resource path="res://Ego/Sakura/Door_RF.mesh" type="ArrayMesh" id=214]
@@ -531,6 +532,8 @@ transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.84371261, -0.63259855, 0.79
 
 [node name="Door_LF" type="MeshInstance" parent="Door_LF_Spatial/Door_LF"]
 mesh = ExtResource( 212 )
+material/4 = ExtResource( 243 )
+material/5 = ExtResource( 243 )
 
 [node name="Window_LF_Spatial" type="Spatial" parent="Door_LF_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.535, 0.305, 0.046 )
@@ -561,6 +564,8 @@ transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.84371261, -0.63259855, -0.7
 
 [node name="Door_RF" type="MeshInstance" parent="Door_RF_Spatial/Door_RF"]
 mesh = ExtResource( 214 )
+material/4 = ExtResource( 243 )
+material/5 = ExtResource( 243 )
 
 [node name="Door_RF_Mirror_Spatial" type="Spatial" parent="Door_RF_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.178, 0.356, 0.044 )

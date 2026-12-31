@@ -3,11 +3,11 @@
  "models": [
   {
    "id": "sakuraaero",
-   "name": "冰焰 · 气动测试",
-   "version": "0.1",
+   "name": "冰焰 · 气动测试版",
+   "version": "0.2",
    "author": "Christoph",
-   "description": "冰焰双尾焰与可升降尾翼。按轮位旋转估算减速，后盖打开时尾翼收起。",
-   "changes": "新增曲面尾翼、冰蓝后缘与双支杆，支持减速模拟和强制展开。",
+   "description": "蓝粉渐变地面灯带、深色前门内饰、镀铬轮毂和亮红刹车钳，保留双尾焰与可升降尾翼。",
+   "changes": "灯带沿车长分段闪动，前门内板与折边采用哑光包边，轮辐与轮缘加入模拟环境反射。",
    "requires": {
     "cars": [
      "MODEL_3"
@@ -51,8 +51,8 @@
     },
     {
      "path": "Ego/3/Model_3.tscn",
-     "size": 52069,
-     "sha256": "30769685d3e0a96f2bb105a4c98b412eea9b9da94c9593dd4b33e753d91bcc0c"
+     "size": 52273,
+     "sha256": "e4e47a277e662df63e01903696740d3c1748f1325eab6f61c689fe631070acd7"
     },
     {
      "path": "Ego/Sakura/Aero/Aero.gd",
@@ -125,6 +125,11 @@
      "sha256": "4552d9874a6203bae1681aff56764562d8515eb4cdbe58b3ab860b3e91ae9fcf"
     },
     {
+     "path": "Ego/Sakura/Chrome.shader",
+     "size": 769,
+     "sha256": "5c923e56eb5527471b3ea694b3a1fde5ab15b4d91c045efb85828c3a8ca6c726"
+    },
+    {
      "path": "Ego/Sakura/DRL.mesh",
      "size": 12872,
      "sha256": "f7531ac2d4658c5a5eeb89da653c8c32d4b295e7ef6ae7719f92493156fd902f"
@@ -138,6 +143,16 @@
      "path": "Ego/Sakura/Defrost_Rear.mesh",
      "size": 32148,
      "sha256": "2f9b6768f4569e8dc0833cfea8ff4e84ded8d98ce4be824f582f90952782622e"
+    },
+    {
+     "path": "Ego/Sakura/Door.shader",
+     "size": 3398,
+     "sha256": "2893b1aed758ba6a0d703bc5d76815bda2390e36c60152cd5e7469fac6c6a70c"
+    },
+    {
+     "path": "Ego/Sakura/DoorTrim.tres",
+     "size": 193,
+     "sha256": "0dba2b1c5e19b4946a271e8bfc6531b108ca9ad73f90ae45816d4f598e3fd0c1"
     },
     {
      "path": "Ego/Sakura/Door_LF.mesh",
@@ -171,8 +186,8 @@
     },
     {
      "path": "Ego/Sakura/Flare/Sill.shader",
-     "size": 1596,
-     "sha256": "43d96bf75e9bdf9af1cbda1e05f5cab75d2b3f4a3a28a830b0d282102fb916de"
+     "size": 1315,
+     "sha256": "26131642a0dc02f42e405f635b72499ab7bff53be79845659cc29578d56fb89a"
     },
     {
      "path": "Ego/Sakura/Flare/Spark.shader",
@@ -231,8 +246,8 @@
     },
     {
      "path": "Ego/Sakura/M0.tres",
-     "size": 212,
-     "sha256": "a7ada86e56603589ed9808fc127f4d76a1f3b5f9d13bf951da102b20adb57005"
+     "size": 169,
+     "sha256": "14645dc487904c81859f9ed23a990d854d822e196187567699e13a97f40579f9"
     },
     {
      "path": "Ego/Sakura/M1.tres",
@@ -286,8 +301,8 @@
     },
     {
      "path": "Ego/Sakura/M25.tres",
-     "size": 212,
-     "sha256": "875ce6c673afd6ff3b033a14724b3cb6d75893343d70c9a8db5232f2967a2c99"
+     "size": 279,
+     "sha256": "6a20c9a5fdd2e817f7a10ab5792bb59f03218f9c417cd9e565d86495b4843b32"
     },
     {
      "path": "Ego/Sakura/M3.tres",
@@ -296,8 +311,8 @@
     },
     {
      "path": "Ego/Sakura/M30.tres",
-     "size": 212,
-     "sha256": "4c7db4f8219bb7e7fc997d0cd227d10f58efd6d2615a90893744b55ae603c7a8"
+     "size": 169,
+     "sha256": "14645dc487904c81859f9ed23a990d854d822e196187567699e13a97f40579f9"
     },
     {
      "path": "Ego/Sakura/M31.tres",
@@ -431,13 +446,13 @@
     },
     {
      "path": "Ego/Sakura/M72.tres",
-     "size": 279,
-     "sha256": "52ee90e954b16c00464ea01eb194a3dfdfe19e597594996f971ca24ac8762573"
+     "size": 278,
+     "sha256": "0675afaf4dd270ca092e518249f8219b085f789ad6402bb6b22e96ee82f6c693"
     },
     {
      "path": "Ego/Sakura/M73.tres",
-     "size": 279,
-     "sha256": "52ee90e954b16c00464ea01eb194a3dfdfe19e597594996f971ca24ac8762573"
+     "size": 278,
+     "sha256": "0675afaf4dd270ca092e518249f8219b085f789ad6402bb6b22e96ee82f6c693"
     },
     {
      "path": "Ego/Sakura/M74.tres",
@@ -1035,7 +1050,8 @@
      }
     ]
    },
-   "download_size": 11911209
+   "download_size": 11913097,
+   "file_count": 117
   }
  ]
 }
