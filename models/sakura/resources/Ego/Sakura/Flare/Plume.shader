@@ -1,25 +1,28 @@
 shader_type spatial;
-render_mode unshaded, cull_disabled, blend_mix, depth_draw_never;
-
-uniform float flow : hint_range(0.0,1.0) = 0.0;
+render_mode unshaded, blend_mix, depth_draw_never, cull_disabled;
+uniform float flow = 0.0;
 uniform float phase = 0.0;
+uniform bool core = false;
+varying float flicker;
+
+void vertex() {
+    float t = UV.x;
+    float clock = TIME * 13.0 + phase;
+    float wave = sin(18.0 * t - clock + 0.65 * sin(clock * 1.7 + UV.y * 3.0));
+    flicker = wave;
+    VERTEX.x *= 1.0 + 0.046 * sin(clock) + 0.026 * sin(2.37 * clock);
+    VERTEX.yz *= 1.0 + 0.20 * wave + 0.10 * sin(UV.y * 5.0 - clock);
+    VERTEX.y += t * (0.049 + 0.016 * sin(13.0*t-clock));
+    VERTEX.z += t * 0.013 * sin(19.0*t - clock*1.43);
+}
 
 void fragment() {
     float t = UV.x;
-    float y = 2.0*UV.y-1.0;
-    float moving = t*(15.0-2.0*flow) - 7.0*TIME + phase;
-    float wave = sin(moving + 0.6*sin(3.0*moving+y*6.0));
-    float arc = 0.095*t*wave + 0.125*t*t*sin(1.76*moving+0.8);
-    float radius = 0.23 + t*(0.49 + 0.12*wave);
-    float d = abs(y-arc)/radius;
-    float vapor = exp(-2.5*d*d);
-    float filament = exp(-8.0*abs(d - 0.45 - 0.18*sin(1.8*moving+y*6.0)));
-    float x = t + 0.042*wave;
-    vec3 tone = mix(vec3(0.71,0.90,1.0),vec3(0.1,0.79,1.0),smoothstep(0.0,0.23,x));
-    tone = mix(tone,vec3(0.07,0.28,0.94),smoothstep(0.19,0.54,x));
-    tone = mix(tone,vec3(0.94,0.98,1.0),smoothstep(0.49,0.84,x));
-    tone = mix(tone,vec3(1.0),0.4*filament);
-    float fade = (1.0-smoothstep(0.59,1.0,t))*(1.0-smoothstep(0.73,1.0,abs(y)));
-    ALBEDO = OUTPUT_IS_SRGB ? tone : pow(tone,vec3(2.2));
-    ALPHA = flow*fade*(0.74*vapor + 0.24*filament)*(0.89+0.11*wave);
+    float ripple = 0.5 + 0.5 * flicker;
+    vec3 cyan = mix(vec3(0.005,0.92,1.0),vec3(0.24,1.0,1.0),ripple);
+    vec3 blue = mix(vec3(0.012,0.085,0.76),vec3(0.025,0.35,1.0),ripple);
+    vec3 hue = core ? cyan : blue;
+    float strength = core ? 0.98 : mix(0.09,0.78,smoothstep(0.26,0.74,t));
+    ALBEDO = OUTPUT_IS_SRGB ? hue : hue*hue;
+    ALPHA = flow * strength * (1.0 - smoothstep(0.64,1.0,t));
 }

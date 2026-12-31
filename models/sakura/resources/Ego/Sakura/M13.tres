@@ -1,11 +1,6 @@
-[gd_resource type="SpatialMaterial" load_steps=2 format=2]
+[gd_resource type="SpatialMaterial" format=2]
 
 [resource]
+flags_unshaded = true
 params_cull_mode = 2
-albedo_color = Color( 0.09, 0.04433551, 0, 1 )
-metallic = 0.14
-metallic_specular = 0.15
-roughness = 0.31543
-emission_enabled = true
-emission = Color( 0.10666699, 0.043509547, 0.0057145539, 1 )
-emission_energy = 0.08
+albedo_color = Color( 0.018, 0.038, 0.065, 1 )

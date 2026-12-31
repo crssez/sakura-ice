@@ -1,10 +1,8 @@
-[gd_resource type="SpatialMaterial" load_steps=2 format=2]
+[gd_resource type="ShaderMaterial" load_steps=3 format=2]
 
-[ext_resource path="res://Ego/Sakura/Sakura_8.png" type="Texture" id=1]
+[ext_resource path="res://Ego/Sakura/Paint.shader" type="Shader" id=1]
+[ext_resource path="res://Ego/Sakura/Sakura_8.png" type="Texture" id=2]
 
 [resource]
-params_cull_mode = 2
-albedo_color = Color( 0.09, 0.09, 0.09, 1 )
-albedo_texture = ExtResource( 1 )
-metallic = 0.16
-roughness = 0.68
+shader = ExtResource( 1 )
+shader_param/livery = ExtResource( 2 )

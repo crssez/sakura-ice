@@ -4,10 +4,10 @@
   {
    "id": "sakurafx",
    "name": "Sakura Ice · 冰焰",
-   "version": "1.2",
+   "version": "1.3",
    "author": "Christoph",
-   "description": "中性白樱花涂装，双侧冰蓝焰纹投影与双钛色尾管。后轮持续转动时出现蓝白渐变尾烟，停转后淡出。",
-   "changes": "樱雪 1.2 中性白材质，增加侧投影、双尾管和后轮驱动的渐变尾烟。",
+   "description": "中性白樱花涂装，贴合门槛与车门的冰蓝焰纹，双钛色尾管和轮速联动的分层青蓝尾焰。",
+   "changes": "采用单层随动后窗、曲面明暗车漆、冰蓝白日行灯和琥珀色转向灯。侧焰分段随门开合，双尾焰按车轮转动变化，停转后淡出。",
    "requires": {
     "cars": [
      "MODEL_3"
@@ -111,8 +111,8 @@
     },
     {
      "path": "Ego/Sakura/DRL.mesh",
-     "size": 2140,
-     "sha256": "95bf3b3795388852d57fc67ee86ae49797cade25452a7da34b886f35f7d060a5"
+     "size": 12872,
+     "sha256": "f7531ac2d4658c5a5eeb89da653c8c32d4b295e7ef6ae7719f92493156fd902f"
     },
     {
      "path": "Ego/Sakura/Defrost_Front.mesh",
@@ -141,18 +141,38 @@
     },
     {
      "path": "Ego/Sakura/Flare/Flare.gd",
-     "size": 3948,
-     "sha256": "4fbf3629c1f74882390d1c53e7a8b5aa063deb096b43051aceac9be13dd40e8d"
+     "size": 6119,
+     "sha256": "976f79e1e8e26739cda347199df1fa679faf9401ad9f69d69bc20ae2927411f0"
     },
     {
      "path": "Ego/Sakura/Flare/Plume.shader",
-     "size": 1099,
-     "sha256": "0ad45b79219c9007905dcd0df5d9c8893fde9af4178deea406bb0c855750ce38"
+     "size": 1057,
+     "sha256": "ae01cf5b4281804482c1bcc47ea327c27987671f3af0a510cc654f8a2bcc36ba"
     },
     {
      "path": "Ego/Sakura/Flare/Sill.shader",
-     "size": 1370,
-     "sha256": "088b383813270bd19bbf85528620537502125d95f395d512f07df088a7c5ef9c"
+     "size": 1104,
+     "sha256": "178e52d1761178915ae99cb1b1e69a2da822c943660c4b4f65641ea4f82f4ede"
+    },
+    {
+     "path": "Ego/Sakura/Flare/SillBodyL.mesh",
+     "size": 24648,
+     "sha256": "b8a690d785915547f289f5494d3fbfff70425ff2ac73acde3df0414bfade956e"
+    },
+    {
+     "path": "Ego/Sakura/Flare/SillBodyR.mesh",
+     "size": 24368,
+     "sha256": "0e374d408c35240fa0650543687de1d40c021a155f63b43b9940980a12bbcea1"
+    },
+    {
+     "path": "Ego/Sakura/Flare/SillDoorL.mesh",
+     "size": 14276,
+     "sha256": "ad8844cefef00d5742d5c7aada25656c5603a7029c5ca535ebe808cf11f54d5d"
+    },
+    {
+     "path": "Ego/Sakura/Flare/SillDoorR.mesh",
+     "size": 15296,
+     "sha256": "2311697f25d18598f7fb13dd87a5bd249924546a3ad3d310fc19544cdbf52386"
     },
     {
      "path": "Ego/Sakura/Fog_Lights_Front.mesh",
@@ -170,6 +190,11 @@
      "sha256": "c034dd32395ebcf4e8fbe13e1d3d65d8b0eed29d353dedd81e6355cb6e312945"
     },
     {
+     "path": "Ego/Sakura/HatchFrame.tres",
+     "size": 148,
+     "sha256": "7569b3c04c9e9fa3e448ff40efd63936adf02afe5f803ed1cf52298be7044ab5"
+    },
+    {
      "path": "Ego/Sakura/Headlights.mesh",
      "size": 21164,
      "sha256": "fb807549033903a92267160ed94794de887767bf3c6adff0e95423295afbbd08"
@@ -185,14 +210,19 @@
      "sha256": "05b8eec708bd022821aec2b071829c9106bee9600f93c32afd6e48d02ace7e6e"
     },
     {
+     "path": "Ego/Sakura/LampPocket.tres",
+     "size": 148,
+     "sha256": "c55152dae6b48dbfbc95410157d15357f249055e173194c2087f7bc02cc7003a"
+    },
+    {
      "path": "Ego/Sakura/Left_Turn_Signal.mesh",
-     "size": 17508,
-     "sha256": "382736d2b2aad90fb665cec3988a916027febd587875bdb0d5cdd2f7b4115e84"
+     "size": 11454,
+     "sha256": "7e8d004a81c18fecf1275f17118ae77b9beea34d50f887ec75ea969c19b707e9"
     },
     {
      "path": "Ego/Sakura/Left_Turn_Signal_Rear_GLOBAL.mesh",
-     "size": 11152,
-     "sha256": "715a50cc0120e108f90424c1ac6cd8d237808966654a638f8246fa498f721140"
+     "size": 11234,
+     "sha256": "c1c47012e28cd92d3f8009bcb76be9a7bfdd386d3cde95dc51ba24ea29ffb247"
     },
     {
      "path": "Ego/Sakura/M0.tres",
@@ -201,8 +231,8 @@
     },
     {
      "path": "Ego/Sakura/M1.tres",
-     "size": 197,
-     "sha256": "11a98e2346858b060ebc9d4ed4fe7c293e0c20ab91431b3075b0a636632c8986"
+     "size": 168,
+     "sha256": "6a97c50b42a4ae5fee36c3e41810f5d3bf5977775947b0456181c9193626224e"
     },
     {
      "path": "Ego/Sakura/M10.tres",
@@ -216,13 +246,13 @@
     },
     {
      "path": "Ego/Sakura/M12.tres",
-     "size": 301,
-     "sha256": "618f3191edb58bb3b02c453e114fb17a039eabf13e095bfe629bb9a8a1cb0288"
+     "size": 279,
+     "sha256": "390ba91f2d5f8648c8b805f1085dcd8cedc07c4058480cb12acd93834458dcc7"
     },
     {
      "path": "Ego/Sakura/M13.tres",
-     "size": 308,
-     "sha256": "1aa9012ef10cfb9d0b9b89f5b0f9ae640860ff23938f4c46f07807f218b5fe4a"
+     "size": 148,
+     "sha256": "c55152dae6b48dbfbc95410157d15357f249055e173194c2087f7bc02cc7003a"
     },
     {
      "path": "Ego/Sakura/M16.tres",
@@ -276,8 +306,8 @@
     },
     {
      "path": "Ego/Sakura/M33.tres",
-     "size": 276,
-     "sha256": "7e6d9157ae1447954ac5d6db42b7967c5257cf44353e503f54f25ed3df5adfa8"
+     "size": 279,
+     "sha256": "0d3373fc229ce39298736a27192f1d7fef50e50368f947f3baa737be1fec0ca4"
     },
     {
      "path": "Ego/Sakura/M4.tres",
@@ -286,23 +316,23 @@
     },
     {
      "path": "Ego/Sakura/M40.tres",
-     "size": 212,
-     "sha256": "bb3a0aad1a4758b0ef1a1b19d8855dc1c766c2ec3824401342958df69c10b577"
+     "size": 148,
+     "sha256": "c55152dae6b48dbfbc95410157d15357f249055e173194c2087f7bc02cc7003a"
     },
     {
      "path": "Ego/Sakura/M41.tres",
-     "size": 212,
-     "sha256": "bb3a0aad1a4758b0ef1a1b19d8855dc1c766c2ec3824401342958df69c10b577"
+     "size": 148,
+     "sha256": "c55152dae6b48dbfbc95410157d15357f249055e173194c2087f7bc02cc7003a"
     },
     {
      "path": "Ego/Sakura/M42.tres",
-     "size": 212,
-     "sha256": "bb3a0aad1a4758b0ef1a1b19d8855dc1c766c2ec3824401342958df69c10b577"
+     "size": 148,
+     "sha256": "c55152dae6b48dbfbc95410157d15357f249055e173194c2087f7bc02cc7003a"
     },
     {
      "path": "Ego/Sakura/M43.tres",
-     "size": 212,
-     "sha256": "bb3a0aad1a4758b0ef1a1b19d8855dc1c766c2ec3824401342958df69c10b577"
+     "size": 148,
+     "sha256": "c55152dae6b48dbfbc95410157d15357f249055e173194c2087f7bc02cc7003a"
     },
     {
      "path": "Ego/Sakura/M46.tres",
@@ -336,8 +366,8 @@
     },
     {
      "path": "Ego/Sakura/M6.tres",
-     "size": 276,
-     "sha256": "a2834baafa30fa9fe617385e300a0e7694fbae0c76c18ae5aa4f3dca39308c54"
+     "size": 279,
+     "sha256": "52ee90e954b16c00464ea01eb194a3dfdfe19e597594996f971ca24ac8762573"
     },
     {
      "path": "Ego/Sakura/M60.tres",
@@ -381,8 +411,8 @@
     },
     {
      "path": "Ego/Sakura/M7.tres",
-     "size": 298,
-     "sha256": "9115d1d28eaa0908e0f1a50f5ca6d5e99699f44e15b53995ac20c0fad7021db5"
+     "size": 279,
+     "sha256": "7e2d7b33d63d2e21225b1e50d9dafb776b5eda405e8486920d456a31731e2075"
     },
     {
      "path": "Ego/Sakura/M70.tres",
@@ -396,28 +426,28 @@
     },
     {
      "path": "Ego/Sakura/M72.tres",
-     "size": 276,
-     "sha256": "a2834baafa30fa9fe617385e300a0e7694fbae0c76c18ae5aa4f3dca39308c54"
+     "size": 279,
+     "sha256": "52ee90e954b16c00464ea01eb194a3dfdfe19e597594996f971ca24ac8762573"
     },
     {
      "path": "Ego/Sakura/M73.tres",
-     "size": 276,
-     "sha256": "a2834baafa30fa9fe617385e300a0e7694fbae0c76c18ae5aa4f3dca39308c54"
+     "size": 279,
+     "sha256": "52ee90e954b16c00464ea01eb194a3dfdfe19e597594996f971ca24ac8762573"
     },
     {
      "path": "Ego/Sakura/M74.tres",
-     "size": 276,
-     "sha256": "a2834baafa30fa9fe617385e300a0e7694fbae0c76c18ae5aa4f3dca39308c54"
+     "size": 279,
+     "sha256": "52ee90e954b16c00464ea01eb194a3dfdfe19e597594996f971ca24ac8762573"
     },
     {
      "path": "Ego/Sakura/M75.tres",
-     "size": 276,
-     "sha256": "a2834baafa30fa9fe617385e300a0e7694fbae0c76c18ae5aa4f3dca39308c54"
+     "size": 279,
+     "sha256": "52ee90e954b16c00464ea01eb194a3dfdfe19e597594996f971ca24ac8762573"
     },
     {
      "path": "Ego/Sakura/M76.tres",
-     "size": 276,
-     "sha256": "a2834baafa30fa9fe617385e300a0e7694fbae0c76c18ae5aa4f3dca39308c54"
+     "size": 279,
+     "sha256": "52ee90e954b16c00464ea01eb194a3dfdfe19e597594996f971ca24ac8762573"
     },
     {
      "path": "Ego/Sakura/M77.tres",
@@ -447,12 +477,12 @@
     {
      "path": "Ego/Sakura/M81.tres",
      "size": 143,
-     "sha256": "6b82c029166da9b4bfb602fa0c0e2c3d9c6369c5c3253e05263435df2cae8acb"
+     "sha256": "21a35882ab18716baffddec8fce4a7c8cb8f449d82af8307dc1160a465469175"
     },
     {
      "path": "Ego/Sakura/M82.tres",
      "size": 142,
-     "sha256": "14634b2a0ba6ca36b0d33f74c064dd517d681431365168bd7967599f8822c827"
+     "sha256": "ddf11dd277fb5ec4bf0bac9511b7995b7ef59cc79aae58792a8f343baf62ff17"
     },
     {
      "path": "Ego/Sakura/M83.tres",
@@ -475,6 +505,16 @@
      "sha256": "80a4c944bdcfaa62178878c0cff2454c137a32fd45783c84cdaacc9e28c7757a"
     },
     {
+     "path": "Ego/Sakura/Paint.shader",
+     "size": 916,
+     "sha256": "ec8379869b8fa87ebd527c2b863bf2b7fd0c121576e9e81b1666b0e0e821e24b"
+    },
+    {
+     "path": "Ego/Sakura/RearGlass.tres",
+     "size": 194,
+     "sha256": "039cf0e1109cff4e6dc43025a8d713a846efdb202d475d60cca864bb0bc8aeb9"
+    },
+    {
      "path": "Ego/Sakura/Reverse_Lights_Left.mesh",
      "size": 50164,
      "sha256": "6212ac6d75fbd66b86bd50d002a90c04db5d7a9b8ec7c2f766f4b567fd02f3ad"
@@ -486,13 +526,13 @@
     },
     {
      "path": "Ego/Sakura/Right_Turn_Signal.mesh",
-     "size": 17476,
-     "sha256": "87b4476fed0de1fc4562d07a4af7d354cb1d8029c62dbfeccbec09e5c70c0a95"
+     "size": 10046,
+     "sha256": "9d7ab24541b1fb9c9af176179ddb0a2a6d00f5678c4277260554272522cf1636"
     },
     {
      "path": "Ego/Sakura/Right_Turn_Signal_Rear_GLOBAL.mesh",
-     "size": 8820,
-     "sha256": "b50d26d3b3b6f3e4987a03502a90a9ca09b2ae102d76088af494daa36b4703ab"
+     "size": 10266,
+     "sha256": "3b8e90a19d2f7e7225e484e4ce32f970d9909f7fb42878c313310531e0b13466"
     },
     {
      "path": "Ego/Sakura/Sakura_0.png.import",
@@ -521,8 +561,8 @@
     },
     {
      "path": "Ego/Sakura/Trunk.mesh",
-     "size": 57967,
-     "sha256": "541d80449d0c027893d1ed8e555540c8e4762c3f709923c29bca92353389e230"
+     "size": 58058,
+     "sha256": "4b22d9499ab5896ddd60bc1c35cbd962820ff18633dd4f08576f41238b7c59d0"
     },
     {
      "path": "Ego/Sakura/Wheel.mesh",
@@ -984,7 +1024,7 @@
      }
     ]
    },
-   "download_size": 11900015
+   "download_size": 11903820
   }
  ]
 }
