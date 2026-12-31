@@ -4,10 +4,10 @@
   {
    "id": "sakurafx",
    "name": "Sakura Ice · 冰焰",
-   "version": "1.4",
+   "version": "1.5",
    "author": "Christoph",
-   "description": "中性白车漆，左右冰蓝地面投影，车尾扩散器处设有轮速联动的青蓝双尾焰。采用 Model 3 原厂玻璃着色器，白色底漆亮度上限默认 0.80。",
-   "changes": "按原厂分区调整玻璃材质，限制白漆高光并保留彩色图案。恢复内侧加宽的地面投影，移除实体尾管，保留分层双尾焰。",
+   "description": "中性白车漆，左右冰蓝地面投影，车尾扩散器处设有轮速联动的青蓝双尾焰。采用 Model 3 原厂玻璃着色器，白色底漆亮度上限默认 0.93。",
+   "changes": "提亮冷白底漆，保留人物与线条。双尾焰新增火星、马赫环、喷口辉光和加速冲击波。",
    "requires": {
     "cars": [
      "MODEL_3"
@@ -140,9 +140,14 @@
      "sha256": "50fd025e3e8fa17233aac13389a8debbd7a67aba14cb9ead9ad1319c054829c6"
     },
     {
+     "path": "Ego/Sakura/Flare/Bands.shader",
+     "size": 1532,
+     "sha256": "58a5ee9425e3c078fd4ff1a1b3d7f5a978482011f0ba6c8315b26a9d057d3621"
+    },
+    {
      "path": "Ego/Sakura/Flare/Flare.gd",
-     "size": 5090,
-     "sha256": "68b9f9f12bf2c084796398f5f715302390f1ea5d1766df435b103ec54c1b0cec"
+     "size": 9340,
+     "sha256": "c569d9ff8bc107a9e1e859eeda045744b6aa5b5e58f0397c3f50e705191e7dd3"
     },
     {
      "path": "Ego/Sakura/Flare/Plume.shader",
@@ -153,6 +158,11 @@
      "path": "Ego/Sakura/Flare/Sill.shader",
      "size": 1596,
      "sha256": "43d96bf75e9bdf9af1cbda1e05f5cab75d2b3f4a3a28a830b0d282102fb916de"
+    },
+    {
+     "path": "Ego/Sakura/Flare/Spark.shader",
+     "size": 718,
+     "sha256": "c1bbe337e7df476849d153b915f0443c4d9555e19446e7378df2087a00fb5ed8"
     },
     {
      "path": "Ego/Sakura/Fog_Lights_Front.mesh",
@@ -486,8 +496,8 @@
     },
     {
      "path": "Ego/Sakura/Paint.shader",
-     "size": 1369,
-     "sha256": "40a547a9b3f65326c7bfecf711b86219e1347687d380efbc7fa2de9774b660f4"
+     "size": 1714,
+     "sha256": "867be50d9ca79693993a91e5423719d5a67b35faa124bec172f66ba06b76df49"
     },
     {
      "path": "Ego/Sakura/RearGlass.tres",
@@ -1010,7 +1020,7 @@
      }
     ]
    },
-   "download_size": 11869674
+   "download_size": 11872137
   }
  ]
 }

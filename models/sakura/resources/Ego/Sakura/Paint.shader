@@ -2,7 +2,7 @@ shader_type spatial;
 render_mode unshaded, cull_disabled;
 
 uniform sampler2D livery : hint_albedo;
-uniform float white_limit : hint_range(0.72, 0.88, 0.08) = 0.80;
+uniform float white_limit : hint_range(0.72, 0.96, 0.01) = 0.93;
 varying vec3 car_normal;
 varying vec3 closed_position;
 
@@ -25,10 +25,15 @@ void fragment() {
     float top = smoothstep(-0.18, 1.0, n.y);
     float shoulder = 1.0 - smoothstep(0.0, 0.21, abs(n.y - 0.43));
     float height = smoothstep(0.13, 0.68, closed_position.y);
-    float relief = clamp(0.69 + 0.255 * top + 0.115 * shoulder + 0.035 * n.x + 0.055 * height, 0.62, 1.0);
+    float relief = clamp(0.903 + 0.068 * top + 0.025 * shoulder + 0.008 * n.x + 0.029 * height, 0.88, 1.0);
     float ink = clamp(0.69 + 0.235 * smoothstep(-0.4, 0.95, n.y)
         + 0.065 * shoulder + 0.042 * n.x + 0.043 * height, 0.59, 0.975);
     float white = white_limit * relief;
     float shade = mix(ink, white, base);
-    ALBEDO = paint * (OUTPUT_IS_SRGB ? shade : shade * shade);
+    // Cool only the low-chroma base. Keep the printed ink curve intact.
+    float shadow = base * (1.0 - smoothstep(0.88, 1.0, relief));
+    vec3 light = shade * mix(vec3(1.0), vec3(0.988, 1.0, 1.012), shadow);
+    vec3 rgb = paint * (OUTPUT_IS_SRGB ? light : light * light);
+    float ceiling = OUTPUT_IS_SRGB ? 0.91764 : 0.823;
+    ALBEDO = min(rgb, vec3(mix(1.0, ceiling, smoothstep(0.0, 0.9, base))));
 }
