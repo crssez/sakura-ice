@@ -1,39 +1,39 @@
 # Sakura Ice · 冰焰
 
-**Model 3　/　1.3　/　Christoph**
+**Model 3　/　1.4　/　Christoph**
 
-## 1.3 车漆、后窗与灯组
+中性白车漆，左右冰蓝地面投影，车尾扩散器处设有轮速联动的青蓝双尾焰。
 
-车漆沿用原始 S3TC 涂装，使用 Godot 3 GLES2 着色器按车身局部法线和高度调整亮度。后窗采用单面深色玻璃，与窗框共用后盖铰链。日行灯和转向灯沿灯腔边缘铺设，随原厂灯组节点切换。侧标灯的静态底座采用深色材质。
+## 订阅
 
-## 冰焰特效
+[https://github.com/crssez/sakura-ice/tree/ice-flare](https://github.com/crssez/sakura-ice/tree/ice-flare)
 
-分支订阅地址为 `https://github.com/crssez/sakura-ice/tree/ice-flare`。左右侧焰分别沿固定侧裙和活动门板铺设。双尾管各有青色内焰和蓝色外焰。脚本读取原厂轮位及轮毂子节点的相对转动，以角速度控制焰长，连续 0.28 秒无转动时隐藏尾焰。
+模型 ID 为 `sakurafx`，分支为 `ice-flare`。清单位于 [apviz.json](apviz.json)。
 
-### 桌面诊断
-
-`IceFlare` 提供两个默认关闭的开关。在测试场景里启用 `debug_force_flow` 可固定满强度检查渲染。关闭强制显示，启用 `debug_motion` 可每半秒记录采样节点、转轴、角度和间隔。车轮几何的局部 Z 轴沿轮轴方向，前轮的转向分量在父坐标系中过滤。
-
-## 造型参考图（上一版离线渲染）
-
-![樱雪左前视角](models/sakura/preview/spin_00.jpg)
-
-珠光银车身搭配冰蓝线条与樱花涂装。左右蝴蝶门、前舱盖、后舱盖和充电盖按模型铰链开合。四个轮位沿用车辆场景的转向与滚动节点。
-
-| 双门开启 | 前后舱开启 |
+| 左前 45° | 左后 45° |
 | --- | --- |
-| ![蝴蝶门](models/sakura/preview/shot_doors.jpg) | ![前后舱](models/sakura/preview/shot_flaps.jpg) |
-| **制动灯** | **充电盖** |
-| ![制动灯](models/sakura/preview/shot_brake.jpg) | ![充电盖](models/sakura/preview/shot_charge_port.jpg) |
+| ![左前视角](docs/front-14.jpg) | ![左后视角](docs/rear-14.jpg) |
 
-## 资源与版本
+浅灰背景，Godot 3.2.2 GLES2 离屏渲染，默认亮度 0.80。尾焰由模拟车轮转动触发。
 
-- 清单位于 `apviz.json`，模型标识为 `sakurafx`。
+## 冰焰
+
+投影固定在地面高度 0.012 m，沿车辆左右两侧从 |Z| 0.45 m 延伸到 1.48 m。亮带中心沿用 1.2 的曲线，约在 |Z| 0.92 m。车门开合时投影保持原位。
+
+双尾焰从扩散器鳍片处伸出。脚本读取轮位和轮毂子节点的相对转动，按角速度调整青色内焰与深蓝外焰的长度。连续 0.28 秒无转动时隐藏尾焰。桌面测试可分别启用 `IceFlare.debug_force_flow` 和 `IceFlare.debug_motion` 检查渲染与采样，两个开关默认关闭。
+
+## 车漆与玻璃
+
+`Paint.shader` 按局部法线和高度区分顶面、肩线与侧面。白色底漆使用 `white_limit`，三档为 0.72、0.80、0.88。彩色图案沿用原有 S3TC 纹理和明暗曲线。
+
+车窗引用原厂 `res://shaders/glass_skybox.shader`，保留默认背面剔除。前挡与门窗用普通玻璃，车顶、后侧固定窗与后盖玻璃使用深色玻璃。单层后窗随原有后盖铰链开合。
+
+## 资源
+
 - 场景入口为 `models/sakura/resources/Ego/3/Model_3.tscn`。
-- 网格、轮毂、制动组件与材质位于 `models/sakura/resources/Ego/Sakura/`。
-- S3TC 纹理位于 `models/sakura/resources/.import/`。
-- 预览包含 72 个环绕角度和 9 张状态图，沿用上版造型参考图。
-- 对应原厂资源包 SHA-256 为 `396334a82f0b08d415c5f3b04ecd714c40a89b6377d26198f65b8e3441e5a75a`。
+- 模型资源位于 `models/sakura/resources/Ego/Sakura/`。
+- 订阅清单中的 72 张环绕图与 9 张状态图沿用早期造型预览。本页上方为 1.4 实际渲染。
+- 原厂资源包 SHA-256 为 `396334a82f0b08d415c5f3b04ecd714c40a89b6377d26198f65b8e3441e5a75a`。
 
 ## 署名
 

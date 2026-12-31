@@ -4,10 +4,10 @@
   {
    "id": "sakurafx",
    "name": "Sakura Ice · 冰焰",
-   "version": "1.3",
+   "version": "1.4",
    "author": "Christoph",
-   "description": "中性白樱花涂装，贴合门槛与车门的冰蓝焰纹，双钛色尾管和轮速联动的分层青蓝尾焰。",
-   "changes": "采用单层随动后窗、曲面明暗车漆、冰蓝白日行灯和琥珀色转向灯。侧焰分段随门开合，双尾焰按车轮转动变化，停转后淡出。",
+   "description": "中性白车漆，左右冰蓝地面投影，车尾扩散器处设有轮速联动的青蓝双尾焰。采用 Model 3 原厂玻璃着色器，白色底漆亮度上限默认 0.80。",
+   "changes": "按原厂分区调整玻璃材质，限制白漆高光并保留彩色图案。恢复内侧加宽的地面投影，移除实体尾管，保留分层双尾焰。",
    "requires": {
     "cars": [
      "MODEL_3"
@@ -56,8 +56,8 @@
     },
     {
      "path": "Ego/Sakura/BodyMesh.mesh",
-     "size": 1750209,
-     "sha256": "7a78dec3ca15dcc3e506f2533024139e49230f03a747295ac86ccce0a01eb060"
+     "size": 1725643,
+     "sha256": "dcbc79a9a5357473c9d013dd64907e87224646774a6262a21437f74d4cc0a0c6"
     },
     {
      "path": "Ego/Sakura/BrakeF.mesh",
@@ -141,8 +141,8 @@
     },
     {
      "path": "Ego/Sakura/Flare/Flare.gd",
-     "size": 6119,
-     "sha256": "976f79e1e8e26739cda347199df1fa679faf9401ad9f69d69bc20ae2927411f0"
+     "size": 5090,
+     "sha256": "68b9f9f12bf2c084796398f5f715302390f1ea5d1766df435b103ec54c1b0cec"
     },
     {
      "path": "Ego/Sakura/Flare/Plume.shader",
@@ -151,28 +151,8 @@
     },
     {
      "path": "Ego/Sakura/Flare/Sill.shader",
-     "size": 1104,
-     "sha256": "178e52d1761178915ae99cb1b1e69a2da822c943660c4b4f65641ea4f82f4ede"
-    },
-    {
-     "path": "Ego/Sakura/Flare/SillBodyL.mesh",
-     "size": 24648,
-     "sha256": "b8a690d785915547f289f5494d3fbfff70425ff2ac73acde3df0414bfade956e"
-    },
-    {
-     "path": "Ego/Sakura/Flare/SillBodyR.mesh",
-     "size": 24368,
-     "sha256": "0e374d408c35240fa0650543687de1d40c021a155f63b43b9940980a12bbcea1"
-    },
-    {
-     "path": "Ego/Sakura/Flare/SillDoorL.mesh",
-     "size": 14276,
-     "sha256": "ad8844cefef00d5742d5c7aada25656c5603a7029c5ca535ebe808cf11f54d5d"
-    },
-    {
-     "path": "Ego/Sakura/Flare/SillDoorR.mesh",
-     "size": 15296,
-     "sha256": "2311697f25d18598f7fb13dd87a5bd249924546a3ad3d310fc19544cdbf52386"
+     "size": 1596,
+     "sha256": "43d96bf75e9bdf9af1cbda1e05f5cab75d2b3f4a3a28a830b0d282102fb916de"
     },
     {
      "path": "Ego/Sakura/Fog_Lights_Front.mesh",
@@ -271,8 +251,8 @@
     },
     {
      "path": "Ego/Sakura/M20.tres",
-     "size": 246,
-     "sha256": "4f8dedd3f5e8cdcc8f964166f9325883cc30d34b7daeff87a7b2eea501c907e2"
+     "size": 489,
+     "sha256": "9b8079e967b54e95e47de29bff6bbafde9509b86b222c7cbc2210842272ae655"
     },
     {
      "path": "Ego/Sakura/M23.tres",
@@ -466,8 +446,8 @@
     },
     {
      "path": "Ego/Sakura/M8.tres",
-     "size": 246,
-     "sha256": "1e0564bed5b5bfaeb52dcf6d412b99690bd01798c2097685d6dab5015da5ad52"
+     "size": 519,
+     "sha256": "2f8d20edd0dd1040c85a1f446c04d19fb099acbab1a4d9f351bdfac934a7fe65"
     },
     {
      "path": "Ego/Sakura/M80.tres",
@@ -506,13 +486,18 @@
     },
     {
      "path": "Ego/Sakura/Paint.shader",
-     "size": 916,
-     "sha256": "ec8379869b8fa87ebd527c2b863bf2b7fd0c121576e9e81b1666b0e0e821e24b"
+     "size": 1369,
+     "sha256": "40a547a9b3f65326c7bfecf711b86219e1347687d380efbc7fa2de9774b660f4"
     },
     {
      "path": "Ego/Sakura/RearGlass.tres",
-     "size": 194,
-     "sha256": "039cf0e1109cff4e6dc43025a8d713a846efdb202d475d60cca864bb0bc8aeb9"
+     "size": 489,
+     "sha256": "9b8079e967b54e95e47de29bff6bbafde9509b86b222c7cbc2210842272ae655"
+    },
+    {
+     "path": "Ego/Sakura/RearLens.tres",
+     "size": 246,
+     "sha256": "4f8dedd3f5e8cdcc8f964166f9325883cc30d34b7daeff87a7b2eea501c907e2"
     },
     {
      "path": "Ego/Sakura/Reverse_Lights_Left.mesh",
@@ -602,7 +587,8 @@
     "mobile/scripts/DefrostRear.gd",
     "mobile/scripts/Marker.gd",
     "mobile/scripts/Vehicles/Model_3.gd",
-    "scripts/ChargePortLED.gd"
+    "scripts/ChargePortLED.gd",
+    "shaders/glass_skybox.shader"
    ],
    "preview": {
     "spin": [
@@ -1024,7 +1010,7 @@
      }
     ]
    },
-   "download_size": 11903820
+   "download_size": 11869674
   }
  ]
 }

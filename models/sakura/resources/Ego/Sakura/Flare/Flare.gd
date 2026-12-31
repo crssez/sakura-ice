@@ -2,10 +2,7 @@ extends Spatial
 
 const SILL = preload("res://Ego/Sakura/Flare/Sill.shader")
 const PLUME = preload("res://Ego/Sakura/Flare/Plume.shader")
-const BODY = [preload("res://Ego/Sakura/Flare/SillBodyL.mesh"), preload("res://Ego/Sakura/Flare/SillBodyR.mesh")]
-const DOOR = [preload("res://Ego/Sakura/Flare/SillDoorL.mesh"), preload("res://Ego/Sakura/Flare/SillDoorR.mesh")]
-const OUTLET = Vector3(-2.35, 0.221, 0.38)
-const SEGMENTS = 32
+const OUTLET = Vector3(-2.228, 0.221, 0.370)
 export(bool) var debug_force_flow = false
 export(bool) var debug_motion = false
 var wheels = []
@@ -31,12 +28,8 @@ func _ready():
     strip.shader = SILL
     for i in range(2):
         var side = 2*i-1
-        var door = "Door_LF" if i==0 else "Door_RF"
-        var anchor = car.get_node(door+"_Spatial/"+door)
-        _instance("IceSill",BODY[i],strip)
-        _instance("IceSillDoor",DOOR[i],strip,anchor)
+        _panels("IceSill", [[Vector3(1.10,0.012,side*0.45), Vector3(-2.27,0,0), Vector3(0,0,side*1.03)]], strip)
         var outlet = Vector3(OUTLET.x, OUTLET.y, side*OUTLET.z)
-        _tip(outlet)
         for core in [false,true]:
             var mat = ShaderMaterial.new()
             mat.shader = PLUME
@@ -50,17 +43,23 @@ func _ready():
             jets.append(jet)
     _sample()
 
-func _instance(label, geometry, mat, anchor=null):
+func _instance(label, mesh_data, mat):
     var obj = MeshInstance.new()
-    obj.name = label+str(get_child_count())
-    obj.mesh = geometry
+    obj.name = label + str(get_child_count())
+    obj.mesh = mesh_data
     obj.material_override = mat
     obj.cast_shadow = GeometryInstance.SHADOW_CASTING_SETTING_OFF
-    if anchor==null:
-        add_child(obj)
-    else:
-        anchor.add_child(obj)
+    add_child(obj)
     return obj
+
+func _panels(label, panels, mat):
+    var st = SurfaceTool.new()
+    st.begin(Mesh.PRIMITIVE_TRIANGLES)
+    for panel in panels:
+        for uv in [Vector2(0,0),Vector2(1,0),Vector2(1,1),Vector2(0,0),Vector2(1,1),Vector2(0,1)]:
+            st.add_uv(uv)
+            st.add_vertex(panel[0] + panel[1]*uv.x + panel[2]*uv.y)
+    return _instance(label,st.commit(),mat)
 
 # Closed around the exhaust axis, with a common vertex at the tip.
 func _tube(core):
@@ -75,25 +74,6 @@ func _tube(core):
                 st.add_uv(Vector2(t,a))
                 st.add_vertex(Vector3(-t*(0.77 if core else 1.0),r*cos(a)*0.87,r*sin(a)*1.12))
     return st.commit()
-
-func _tip(origin):
-    # Outer barrel, bevel, brushed lip, shadowed bore and recessed back.
-    var rings = [[0.245,0.094,0.16],[0.022,0.094,0.42],[0.0,0.086,0.94],[0.0,0.073,0.65],[0.012,0.067,0.16],[0.049,0.064,0.045],[0.05,0.0,0.012]]
-    var st = SurfaceTool.new()
-    st.begin(Mesh.PRIMITIVE_TRIANGLES)
-    for i in range(SEGMENTS):
-        for j in range(rings.size()-1):
-            for index in [0,1,3,0,3,2]:
-                var ring = rings[j + (index & 1)]
-                var theta = 2.0*PI*(i+(index >> 1))/SEGMENTS
-                var k = ring[2]*(0.68+0.30*cos(theta))
-                st.add_color(Color(k*0.81,k*0.93,k,1.0))
-                st.add_vertex(origin+Vector3(ring[0],ring[1]*cos(theta)*0.86,ring[1]*sin(theta)*1.16))
-    var metal = SpatialMaterial.new()
-    metal.flags_unshaded = true
-    metal.vertex_color_use_as_albedo = true
-    metal.params_cull_mode = SpatialMaterial.CULL_DISABLED
-    _instance("Titanium",st.commit(),metal)
 
 # Compare complete rotations, ignoring scale. Track factory wheel replacements
 # by identity so a newly attached hub starts with zero measured roll.
